@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brasa Pizzaria — pizza de forno a lenha em Sorocaba</title>
+<meta name="description" content="Pizza de fermentação natural, assada no forno a lenha. Veja o cardápio, monte seu pedido e mande direto no WhatsApp.">
+<meta property="og:title" content="Brasa Pizzaria — amor à primeira fatia">
+<meta property="og:description" content="Cardápio completo e pedido direto no WhatsApp. Forno a lenha, Sorocaba.">
+<meta property="og:image" content="https://brunolenses.com/lensescode/pizzaria/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://brunolenses.com/lensescode/pizzaria/index.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Brasa Pizzaria","servesCuisine":"Pizza","description":"Pizza de fermentação natural assada no forno a lenha.","url":"https://brunolenses.com/lensescode/pizzaria/index.html","image":"https://brunolenses.com/lensescode/pizzaria/assets/og.jpg","telephone":"+55 15 99773-0671","priceRange":"$$","openingHours":"Tu-Su 18:00-23:30","hasMenu":"https://brunolenses.com/lensescode/pizzaria/index.html#cardapio","address":{"@type":"PostalAddress","addressLocality":"Sorocaba","addressRegion":"SP","addressCountry":"BR"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/pizza-calabresa.webp" fetchpriority="high">
+<link rel="stylesheet" href="style.css">
+<meta property="og:url" content="https://brunolenses.com/lensescode/pizzaria/">
+</head>
+<body>
+
+<header class="topo">
+  <a class="marca" href="#inicio" aria-label="Brasa Pizzaria, início"><b>BRASA</b><i>/</i><small>pizzaria<br>forno a lenha</small></a>
+  <nav class="menu" aria-label="Menu principal">
+    <a href="#camadas">A massa</a>
+    <a href="#sabores">Sabores</a>
+    <a href="#cardapio">Cardápio</a>
+  </nav>
+  <button class="botao botao-cor" type="button" data-pedir>Pedir agora</button>
+</header>
+
+<main>
+  <!-- 1. ABERTURA -->
+  <section class="tela hero" id="inicio" aria-labelledby="titulo-hero">
+    <p class="hero-sobre">Sorocaba · terça a domingo · 18h às 23h30</p>
+    <div class="hero-palavra" aria-hidden="true"><span>P</span><span>I</span><span>Z</span><span>Z</span><span>A</span></div>
+    <div class="hero-pizza" id="heroPizza">
+      <img class="gira" src="assets/pizza-calabresa.webp" srcset="assets/pizza-calabresa-560.webp 560w, assets/pizza-calabresa.webp 1000w" sizes="(max-width: 700px) 92vw, 46vw" width="1000" height="1000" alt="Pizza de calabresa inteira, vista de cima" fetchpriority="high">
+    </div>
+    <div class="hero-texto">
+      <h1 id="titulo-hero">Amor à primeira <em>fatia.</em></h1>
+      <p>Massa de fermentação natural, 48 horas de descanso e forno a lenha. Do jeito que pizza tem que ser.</p>
+      <div class="acoes">
+        <button class="botao botao-cor" type="button" data-pedir>Montar meu pedido</button>
+        <a class="botao botao-linha" href="#cardapio">Ver cardápio</a>
+      </div>
+    </div>
+    <a class="desce" href="#camadas" aria-label="Rolar para a próxima seção"><span></span></a>
+  </section>
+
+  <!-- 2. CAMADAS -->
+  <section class="tela camadas" id="camadas" aria-labelledby="titulo-camadas">
+    <div class="camadas-texto">
+      <p class="selo">Camada por camada</p>
+      <h2 id="titulo-camadas">Feita <em>diferente.</em></h2>
+      <ol class="lista-camadas" id="listaCamadas">
+        <li><b>01</b> Massa de fermentação natural</li>
+        <li><b>02</b> Molho de tomate italiano</li>
+        <li><b>03</b> Muçarela de búfala</li>
+        <li><b>04</b> Calabresa artesanal</li>
+        <li><b>05</b> Manjericão fresco</li>
+      </ol>
+      <label class="montar">
+        <span>Monte a pizza</span>
+        <input type="range" id="montar" min="0" max="100" value="0" aria-label="Montar a pizza camada por camada">
+      </label>
+    </div>
+    <div class="pilha" id="pilha" aria-hidden="true">
+      <img src="assets/camada-massa-560.webp" srcset="assets/camada-massa-560.webp 560w, assets/camada-massa.webp 1000w" sizes="(max-width: 700px) 80vw, 38vw" width="1000" height="1000" alt="" loading="lazy">
+      <img src="assets/camada-molho-560.webp" srcset="assets/camada-molho-560.webp 560w, assets/camada-molho.webp 1000w" sizes="(max-width: 700px) 80vw, 38vw" width="1000" height="1000" alt="" loading="lazy">
+      <img src="assets/camada-queijo-560.webp" srcset="assets/camada-queijo-560.webp 560w, assets/camada-queijo.webp 1000w" sizes="(max-width: 700px) 80vw, 38vw" width="1000" height="1000" alt="" loading="lazy">
+      <img src="assets/camada-calabresa-560.webp" srcset="assets/camada-calabresa-560.webp 560w, assets/camada-calabresa.webp 1000w" sizes="(max-width: 700px) 80vw, 38vw" width="1000" height="1000" alt="" loading="lazy">
+      <img src="assets/camada-manjericao-560.webp" srcset="assets/camada-manjericao-560.webp 560w, assets/camada-manjericao.webp 1000w" sizes="(max-width: 700px) 80vw, 38vw" width="1000" height="1000" alt="" loading="lazy">
+    </div>
+  </section>
+
+  <!-- 3. SABORES -->
+  <section class="tela sabores" id="sabores" aria-labelledby="titulo-sabores" aria-roledescription="carrossel">
+    <h2 id="titulo-sabores" class="sr">Sabores da casa</h2>
+    <p class="selo selo-centro">Escolha o seu sabor</p>
+    <div class="sabor-nome" id="saborNome" aria-hidden="true">CALABRESA</div>
+    <div class="carrossel" id="carrossel"></div>
+    <div class="sabor-info">
+      <div>
+        <h3 id="saborTitulo">Calabresa</h3>
+        <p id="saborDesc">Calabresa artesanal, cebola roxa e muçarela.</p>
+      </div>
+      <div class="sabor-controles">
+        <button type="button" class="seta" id="ant" aria-label="Sabor anterior">←</button>
+        <span id="saborNum" aria-live="polite">01 / 05</span>
+        <button type="button" class="seta" id="prox" aria-label="Próximo sabor">→</button>
+      </div>
+      <button type="button" class="botao botao-cor" id="pedirSabor">Pedir esta · <span id="saborPreco">R$ 59</span></button>
+    </div>
+  </section>
+
+  <!-- 4. CARDÁPIO -->
+  <section class="cardapio" id="cardapio" aria-labelledby="titulo-cardapio">
+    <div class="cardapio-topo">
+      <p class="selo">Grande, 8 fatias · broto e média no pedido</p>
+      <h2 id="titulo-cardapio">Cardápio</h2>
+    </div>
+    <div class="cardapio-grade" id="cardapioGrade"></div>
+  </section>
+
+  <!-- 5. FECHAMENTO -->
+  <section class="tela final" id="pedido" aria-labelledby="titulo-final">
+    <div class="final-texto">
+      <h2 id="titulo-final">Boa demais pra <em>dividir.</em></h2>
+      <p>Monte o pedido aqui, ele chega pronto no nosso WhatsApp. Entrega em até 45 minutos ou retirada no balcão.</p>
+      <button class="botao botao-cor" type="button" data-pedir>Montar meu pedido</button>
+    </div>
+    <div class="final-fatia">
+      <span class="vapor" aria-hidden="true"><i></i><i></i><i></i></span>
+      <img src="assets/fatia-puxando-queijo-560.webp" srcset="assets/fatia-puxando-queijo-560.webp 560w, assets/fatia-puxando-queijo.webp 1000w" sizes="(max-width: 700px) 86vw, 44vw" width="1000" height="1000" alt="Fatia de pizza sendo puxada, com o queijo esticando" loading="lazy">
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="rodape-grande" aria-hidden="true">BRASA</div>
+  <div class="rodape-linhas">
+    <p><b>Endereço</b>Rua Exemplo, 123 · Sorocaba – SP</p>
+    <p><b>Horário</b>Terça a domingo, 18h às 23h30</p>
+    <p><b>Pedidos</b><a href="https://wa.me/5515997730671?text=Oi%2C%20Brasa!%20Quero%20fazer%20um%20pedido." target="_blank" rel="noopener">WhatsApp (15) 99773-0671</a></p>
+    <p><b>Mais</b><a href="politica.html">Privacidade</a></p>
+  </div>
+  <p class="credito">Site por <a href="https://brunolenses.com/lensescode" target="_blank" rel="noopener">Lenses Code</a></p>
+</footer>
+
+<!-- PEDIDO -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitulo" hidden>
+  <div class="modal-fundo" data-fechar></div>
+  <form class="modal-caixa" id="formPedido">
+    <button type="button" class="fechar" data-fechar aria-label="Fechar pedido">×</button>
+    <img class="modal-pizza" id="modalPizza" src="assets/pizza-calabresa-560.webp" width="560" height="560" alt="" loading="lazy">
+    <div class="modal-campos">
+      <p class="selo">Seu pedido</p>
+      <h2 id="modalTitulo">Boa <em>escolha.</em></h2>
+      <label>Sabor<select id="fSabor"></select></label>
+      <label>Meio a meio (opcional)<select id="fMeio"><option value="">Sabor inteiro</option></select></label>
+      <fieldset>
+        <legend>Tamanho</legend>
+        <div class="chips" id="fTamanho"></div>
+      </fieldset>
+      <label>Borda<select id="fBorda"></select></label>
+      <div class="linha-qtd">
+        <span>Quantidade</span>
+        <div class="qtd"><button type="button" id="menos" aria-label="Diminuir">−</button><output id="fQtd">1</output><button type="button" id="mais" aria-label="Aumentar">+</button></div>
+      </div>
+      <label>Observação<input id="fObs" maxlength="120" placeholder="Ex.: sem cebola"></label>
+      <a class="botao botao-cor botao-largo" id="enviar" href="#" target="_blank" rel="noopener">Enviar no WhatsApp · <span id="total">R$ 59</span></a>
+    </div>
+  </form>
+</div>
+
+<script src="main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+Sitemap: https://brunolenses.com/lensescode/casa-de-luxo/sitemap.xml

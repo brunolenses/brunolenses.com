@@ -47,5 +47,68 @@
   "capa": "capas/copa.jpg",
   "nome": "Copa",
   "texto": "Abertura em 3D: a arara entra voando do fundo da mata, passa pelo título e segue circulando entre as folhas. A câmera acompanha o mouse e a rolagem."
+ },
+ {
+  "link": "pizzaria",
+  "url": "https://brunolenses.com/lensescode/pizzaria/",
+  "capa": "capas/pizzaria.jpg",
+  "nome": "Pizzaria · cardápio e pedido",
+  "texto": "Fundo preto, letra condensada gigante e pizza de verdade recortada. Abre com o \"PIZZA\" subindo letra por letra e a pizza girando, que inclina com o mouse. Depois a pizza se monta camada por camada com a rolagem (ou no controle). No carrossel de sabores, o nome gigante e a cor do site mudam com cada pizza; arrasta pro lado. Cardápio completo e pedido montado no site (sabor, meio a meio, tamanho, borda, quantidade) que chega pronto no WhatsApp com o total."
+ },
+ {
+  "link": "hamburgueria",
+  "url": "https://brunolenses.com/lensescode/hamburgueria/",
+  "capa": "capas/hamburgueria.jpg",
+  "nome": "Hamburgueria · cardápio e pedido",
+  "texto": "Mesmo motor da pizzaria, versão burger. \"BURGER\" gigante atrás do lanche, o hambúrguer se monta camada por camada na rolagem, carrossel de lanches com a cor mudando, cardápio com porções e bebidas e pedido (combo, adicional, quantidade) direto no WhatsApp."
+ },
+ {
+  "link": "provador",
+  "url": "https://brunolenses.com/lensescode/provador/",
+  "capa": "capas/provador.jpg",
+  "nome": "Provador",
+  "texto": "Abre com a modelo no meio do loft e os painéis de vidro em volta. Ao tocar num look, uma linha de luz desce pelo corpo e troca a roupa, e ao lado aparecem as peças com preço. Dá pra trocar a luz (dia, fim de tarde, noite), ver meio corpo, desfazer, escolher o tamanho e pôr na sacola, que fecha o pedido no WhatsApp. Embaixo, a coleção leva cada look de volta ao provador."
+ },
+ {
+  "link": "predio",
+  "url": "https://brunolenses.com/lensescode/predio/",
+  "capa": "capas/predio.jpg",
+  "nome": "Prédio aceso",
+  "texto": "Abre na torre ao anoitecer. Passar o mouse num andar acende o andar e mostra número, situação e preço; o clique dá zoom e o andar vira uma planta 3D com pontos nos cômodos, painel ao lado e fotos em tela cheia. A cobertura voa antes até o terraço com piscina. Embaixo, a página clara conta a arquitetura, o apartamento, a cobertura e os números, e o formulário de visita manda o pedido pro WhatsApp."
+ },
+ {
+  "link": "viagem",
+  "url": "https://brunolenses.com/lensescode/viagem/",
+  "capa": "capas/viagem.jpg",
+  "nome": "Janela de avião",
+  "texto": "Abre numa cabine com três janelas de avião, as persianas sobem e a rolagem atravessa a janela do meio, desce pelas nuvens até a ilha e ela vira o primeiro cartão. Os destinos empilham, viram um baralho, o globo de pontinhos desenha as rotas, o cartão de embarque se rasga e a viagem termina à noite, de volta à cabine, com o formulário que manda o pedido pro WhatsApp."
+ },
+ {
+  "link": "sushi",
+  "url": "https://brunolenses.com/lensescode/sushi/",
+  "capa": "capas/sushi.jpg",
+  "nome": "Cartaz de sushi",
+  "texto": "Cara de cartaz pop, com a comida toda em 3D feita no código e sem nenhuma foto. Abre com um nigiri se montando na tela. No topo, o \"SHARI\" gigante estica as letras perto do mouse, a barca de sushi cai por cima e os hashis dá pra pegar, arrastar e soltar. O dia passa em quatro horários (06h, 10h, 12h e 23h), cada um com sua cor e sua peça 3D. Na esteira kaiten os pratos rodam e a cor do prato diz o preço; o clique abre o prato e manda pra comanda, que imprime o pedido e vai pronta pro WhatsApp. Troca de paleta com ?tema=matcha e ?tema=rosa."
+ },
+ {
+  "link": "picape",
+  "url": "https://brunolenses.com/lensescode/picape/",
+  "capa": "capas/picape.jpg",
+  "nome": "Picape de trilha",
+  "texto": "Abre com a picape de frente, simétrica, e a rolagem vira câmera: entra no farol e desliza pela lateral até a caçamba. O nome grego κύων vira KYON letra por letra, como placa de aeroporto. Um botão de vidro abre seis bolhas com os modos de chão (asfalto, água, barro, areia, pedra, rally), cada um com foto e som de motor de verdade. Tem pontos que explicam cada peça, ficha com números que contam, galeria de fim de semana que arrasta pro lado, o desenho da picape mudando de 1996 a 2027 e o test drive agendado pelo WhatsApp. Som do começo ao fim, com botão pra desligar."
+ },
+ {
+  "link": "casa-de-luxo",
+  "url": "https://brunolenses.com/lensescode/casa-de-luxo/",
+  "capa": "capas/casa-de-luxo.jpg",
+  "nome": "LENXES · Casa de luxo",
+  "texto": "Apresentação da casa com vidro que acompanha o mouse ou o dedo, ambientes em duas colunas, galeria de fotos ampliáveis e agendamento de visita pelo WhatsApp. O azul Aqua Splash acompanha as fotos da fachada, do jardim e da piscina."
+ },
+ {
+  "link": "portfolio-lima",
+  "url": "https://brunolenses.com/lensescode/portfolio-lima/",
+  "capa": "capas/portfolio-lima.jpg",
+  "nome": "Portfólio lima · versão 1",
+  "texto": "Verde-limão com preto e letra pesada. Abre numa apresentação em tela cheia: o \"Eu sou VERA\" lima vira as fotos, uma atrás da outra, com faixas verticais de vidro varrendo a tela (clique pra passar). Um ponto vermelho segue o mouse. Depois a frase \"Faço imagens que se recusam a ficar paradas\" com uma foto em pílula no meio do texto, a grade de trabalhos que aparece na rolagem e dá zoom no mouse, uma faixa correndo, o Reel e o fechamento \"Bora virar o próximo quadro\" com WhatsApp. O rodapé fecha com o nome gigante."
  }
 ]

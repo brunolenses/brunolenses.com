@@ -1,0 +1,156 @@
+/* VERA Lume — modelo de portfólio inspirado no carrossel "OSCAR" (ver referencia/) */
+:root{
+  --lima:#D4FF3F; --preto:#0E0E0E; --grafite:#1A1A1A; --porcelana:#F3F1EC; --cinza:#9A9A9A;
+  --pesada:'Anton',Impact,sans-serif; --serif:'Instrument Serif',Georgia,serif; --texto:'Inter',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+body{background:var(--preto);color:var(--porcelana);font-family:var(--texto);overflow-x:hidden;line-height:1.5}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+.serif{font-family:var(--serif);font-style:italic;text-transform:none;font-weight:400;color:var(--lima)}
+
+/* grão de filme por cima de tudo */
+.grao{position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.07;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation:grao 1s steps(4) infinite}
+@keyframes grao{0%{background-position:0 0}25%{background-position:-37px 21px}50%{background-position:29px -43px}75%{background-position:-17px -11px}}
+
+/* topo */
+.topo{position:fixed;top:14px;left:14px;right:14px;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.marca{background:var(--porcelana);color:var(--preto);font-family:var(--pesada);font-size:18px;letter-spacing:.02em;padding:8px 14px;border-radius:999px}
+.marca em{font-family:var(--serif);font-size:17px;letter-spacing:0}
+.menu{display:flex;gap:4px;background:rgba(20,20,20,.7);backdrop-filter:blur(10px);padding:5px;border-radius:999px}
+.menu a{font-size:13px;padding:7px 14px;border-radius:999px;transition:background .25s}
+.menu a:hover{background:var(--porcelana);color:var(--preto)}
+.botao{display:inline-block;font-weight:700;font-size:13px;padding:10px 18px;border-radius:999px;transition:transform .25s}
+.botao:hover{transform:translateY(-2px)}
+.botao-lima{background:var(--lima);color:var(--preto)}
+.botao-preto{background:var(--preto);color:var(--lima);font-size:16px;padding:16px 28px}
+
+/* 1. abertura */
+.hero{min-height:100svh;display:grid;place-items:center;padding:90px 14px 14px;
+  background:radial-gradient(circle at 20% 10%,#2b2b2b 0,transparent 40%),linear-gradient(135deg,#050505,#1c1c1c 50%,#050505)}
+.hero-bloco{position:relative;width:min(1200px,100%);background:var(--lima);color:var(--preto);border-radius:10px;padding:clamp(18px,3vw,36px);overflow:hidden}
+.hero-eu{font-family:var(--serif);font-style:italic;font-size:clamp(40px,8vw,120px);line-height:.8}
+.hero-nome{font-family:var(--pesada);font-weight:400;font-size:clamp(110px,30vw,440px);line-height:.82;letter-spacing:-.01em}
+.fatias{display:block;background:linear-gradient(var(--preto),var(--preto));-webkit-background-clip:text;background-clip:text}
+.hero-rodape{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px;font-weight:500;margin-top:14px;border-top:1.5px solid var(--preto);padding-top:10px}
+
+/* efeito forte 1: o nome se monta em fatias verticais */
+.js .fatias{clip-path:inset(0 100% 0 0)}
+.js .hero.pronto .fatias{animation:fatiar 1.3s cubic-bezier(.7,0,.2,1) forwards}
+@keyframes fatiar{0%{clip-path:inset(0 100% 0 0);filter:blur(6px)}60%{filter:blur(0)}100%{clip-path:inset(0 0 0 0)}}
+.hero-bloco::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;
+  background:repeating-linear-gradient(90deg,transparent 0 46px,rgba(0,0,0,.18) 46px 48px)}
+.js .hero.pronto .hero-bloco::after{animation:listras 1.6s ease forwards}
+@keyframes listras{0%{opacity:1;transform:translateX(-8%)}100%{opacity:0;transform:translateX(8%)}}
+
+/* 2. promessa */
+.promessa{display:grid;grid-template-columns:1.6fr 1fr;gap:40px;align-items:end;padding:120px clamp(14px,4vw,56px)}
+.manifesto{font-family:var(--pesada);text-transform:uppercase;font-size:clamp(44px,7.5vw,118px);line-height:.95}
+.manifesto .serif{font-size:1.05em}
+.pilula{display:inline-block;width:1.9em;height:.82em;border-radius:999px;overflow:hidden;vertical-align:middle;border:3px solid var(--lima)}
+.pilula img{width:100%;height:100%;object-fit:cover}
+.promessa-lado p{color:#cfcfcf;max-width:36ch;margin-bottom:18px}
+.link-seta{color:var(--lima);font-weight:700;border-bottom:1.5px solid var(--lima);padding-bottom:2px}
+
+/* 3. trabalhos */
+.trabalhos{padding:40px clamp(14px,4vw,56px) 100px}
+.titulo-secao{font-family:var(--pesada);font-weight:400;font-size:clamp(64px,12vw,180px);line-height:.9;text-transform:uppercase;margin-bottom:28px}
+.titulo-secao sup{font-family:var(--serif);font-style:italic;color:var(--lima);font-size:.3em;vertical-align:top}
+.grade{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-flow:dense;gap:14px}
+.card{position:relative;border-radius:10px;overflow:hidden;background:var(--grafite);aspect-ratio:4/5}
+.card.alto{grid-row:span 2;aspect-ratio:auto}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .5s}
+.card figcaption{position:absolute;left:10px;bottom:10px;background:rgba(14,14,14,.75);backdrop-filter:blur(6px);font-size:12px;font-weight:500;padding:6px 12px;border-radius:999px}
+/* efeito forte 2: zoom + aparece da rolagem */
+.card:hover img{transform:scale(1.08)}
+.js .card{opacity:0;transform:translateY(40px) scale(.97);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .card.visivel{opacity:1;transform:none}
+
+/* 4. faixa */
+.faixa{background:var(--lima);color:var(--preto);overflow:hidden;transform:rotate(-2deg);margin:20px 0}
+.faixa-trilho{display:flex;width:max-content;animation:correr 22s linear infinite}
+.faixa-trilho span{font-family:var(--pesada);font-size:clamp(28px,4vw,52px);text-transform:uppercase;padding:10px 0;white-space:nowrap}
+@keyframes correr{to{transform:translateX(-50%)}}
+
+/* 5. reel */
+.reel{position:relative;margin:100px clamp(14px,4vw,56px);border-radius:10px;overflow:hidden;height:min(80vh,760px)}
+.reel img{width:100%;height:100%;object-fit:cover;filter:saturate(1.15)}
+.reel-titulo{position:absolute;left:24px;bottom:56px;font-family:var(--pesada);font-weight:400;font-size:clamp(90px,16vw,240px);line-height:.85;text-transform:uppercase;color:var(--lima);text-shadow:0 4px 30px rgba(0,0,0,.45)}
+.reel-titulo sup{font-family:var(--serif);font-style:italic;font-size:.25em;vertical-align:top}
+.reel-sub{position:absolute;left:28px;bottom:22px;font-weight:500}
+
+/* 6. fechamento */
+.cta{background:var(--lima);color:var(--preto);margin:0 clamp(14px,4vw,56px);border-radius:10px;padding:clamp(28px,6vw,80px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px}
+.cta h2{font-family:var(--pesada);font-weight:400;font-size:clamp(56px,9vw,150px);line-height:.9;text-transform:uppercase}
+.cta .serif{color:var(--preto)}
+
+/* rodapé */
+.rodape{padding:40px clamp(14px,4vw,56px) 0;overflow:hidden}
+.rodape-linha{display:flex;gap:24px;flex-wrap:wrap;font-size:13px;color:var(--cinza)}
+.rodape-linha a:hover{color:var(--lima)}
+.rodape-marca{font-family:var(--pesada);font-size:clamp(120px,34vw,520px);line-height:.8;text-align:center;color:var(--porcelana);margin-top:20px;transform:translateY(12%)}
+
+/* WhatsApp flutuante */
+.zap{position:fixed;right:16px;bottom:16px;z-index:45;background:#25D366;color:#06210f;font-weight:700;font-size:14px;padding:12px 18px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+
+/* celular */
+@media (max-width:760px){
+  .menu{display:none}
+  .promessa{grid-template-columns:1fr;padding-top:80px}
+  .grade{grid-template-columns:1fr 1fr;gap:10px}
+  .card.alto{grid-row:auto;aspect-ratio:4/5}
+  .reel{height:70vh}
+}
+
+/* reduzir movimento: tudo parado e visível */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .fatias{clip-path:none}
+  .js .card{opacity:1;transform:none}
+}
+
+/* telas muito altas: a abertura não precisa ocupar tudo */
+@media (min-height:1400px){.hero{min-height:900px}}
+@media (max-width:420px){.topo .botao-lima{font-size:11px;padding:8px 12px}}
+
+/* computador: grade 3x3 sem buraco (3 altos + 3 normais) */
+@media (min-width:761px){
+  .grade{grid-template-rows:repeat(3,minmax(0,1fr));grid-auto-flow:row}
+  .grade .card{aspect-ratio:auto;min-height:300px}
+  .grade .card:nth-child(1){grid-column:1;grid-row:1 / span 2}
+  .grade .card:nth-child(2){grid-column:2;grid-row:1}
+  .grade .card:nth-child(3){grid-column:3;grid-row:1 / span 2}
+  .grade .card:nth-child(4){grid-column:1;grid-row:3}
+  .grade .card:nth-child(5){grid-column:2;grid-row:2 / span 2}
+  .grade .card:nth-child(6){grid-column:3;grid-row:3}
+}
+
+/* ===== abertura nova: tela cheia com faixas de vidro ===== */
+.hero{min-height:auto;display:block;place-items:normal;padding:76px 14px 0;background:var(--preto)}
+.palco{position:relative;height:calc(100svh - 90px);min-height:520px;border-radius:12px;overflow:hidden;background:var(--lima);isolation:isolate}
+.slide{position:absolute;inset:0;opacity:0}
+.slide.ativo{opacity:1}
+.slide img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.s-lima{background:var(--lima);color:var(--preto);display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(18px,3vw,40px)}
+.s-lima .hero-eu{font-family:var(--serif);font-style:italic;font-size:clamp(48px,9vw,150px);line-height:.8}
+.s-lima .hero-nome{font-family:var(--pesada);font-weight:400;font-size:clamp(150px,33vw,560px);line-height:.8;letter-spacing:-.01em;margin-bottom:-.06em}
+.s-lima .hero-rodape{position:absolute;top:clamp(18px,3vw,40px);left:clamp(18px,3vw,40px);right:clamp(18px,3vw,40px);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:'Courier New',monospace;font-size:12px;text-transform:uppercase;letter-spacing:.06em;border:0;margin:0;padding:0}
+.contador{position:absolute;right:16px;bottom:14px;z-index:5;font-family:'Courier New',monospace;font-size:12px;background:rgba(14,14,14,.7);color:var(--porcelana);padding:6px 10px;border-radius:999px;backdrop-filter:blur(6px)}
+/* faixas da transição */
+.faixas{position:absolute;inset:0;z-index:3;pointer-events:none}
+.faixa-v{position:absolute;inset:0;overflow:hidden}
+.faixa-v>.slide{opacity:1;will-change:transform}
+.faixa-v::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(90deg,#000 0,#000 9%,rgba(255,255,255,.45) 12%,rgba(255,255,255,.08) 22%,transparent 40%,transparent 82%,rgba(255,255,255,.22) 94%,#000 100%);
+  opacity:var(--brilho,0);transition:opacity .45s ease}
+@media (max-width:760px){.palco{height:72svh;min-height:460px}.s-lima .hero-nome{font-size:46vw}.s-lima .hero-eu{font-size:15vw}.s-lima .hero-rodape span:nth-child(2){display:none}}
+
+/* ponto vermelho que segue o mouse (só com mouse) */
+.cursor{position:fixed;left:0;top:0;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#FF2D2D;z-index:60;pointer-events:none;opacity:0;transition:opacity .25s,width .25s,height .25s,margin .25s}
+.cursor.on{opacity:1}
+.cursor.grande{width:46px;height:46px;margin:-23px 0 0 -23px}
+@media (hover:none){.cursor{display:none}}

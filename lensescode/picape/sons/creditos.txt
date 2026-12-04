@@ -1,0 +1,9 @@
+Sons do site KYON
+
+Motor e cascalho (Freesound, licença CC0, domínio público):
+- partida.mp3, modo-pedra.mp3: "delivery truck engine start very close and idle" por kyles  https://freesound.org/people/kyles/sounds/455737/
+- ronco.mp3, modo-rally.mp3, modo-asfalto.mp3: "Cars - truck idling and revving" por jodybruchon  https://freesound.org/people/jodybruchon/sounds/433866/
+- modo-barro.mp3, modo-areia.mp3: "Truck Pulling Away On Gravel Then Doing Donuts" por mwchristian95  https://freesound.org/people/mwchristian95/sounds/725428/
+
+Interface (clique, fechar, liga, desliga, trava, enviar, passo): uisfx, pacote mechanical (CC0).
+hover, detente, abrir, deslize, whoosh, swoosh, impacto, engrenagem, tique, riser, lamina: biblioteca Lenses Code (Componentes/Sons/Cortados).
