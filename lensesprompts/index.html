@@ -4,7 +4,7 @@
 <meta name="description" content="Prompts de IA para foto com o seu rosto, sites e UX de vidro. E-book grátis com 30 prompts e O Ouro, com o Caderno Muse (64 comandos), 41 prompts de imagem, 10 componentes de vidro, 5 sites completos e templates PSD.">
 <meta property="og:title" content="Lenses Prompts — prompts que viram foto de capa">
 <meta property="og:description" content="Baixe grátis 30 prompts de imagem, UX e landing page. Por Bruno Lenses.">
-<meta property="og:image" content="https://brunolenses.com/lensesprompts/img/gratis-capa.jpg">
+<meta property="og:image" content="https://brunolenses.com/lensesprompts/img/ouro-capa.jpg">
 <meta name="theme-color" content="#121414">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Familjen+Grotesk:wght@400;500;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
@@ -33,22 +33,31 @@ nav .lk{display:flex;gap:28px;font-size:15px}
 nav .btn{padding:11px 18px;font-size:14px}
 @media(max-width:820px){nav .lk{display:none}}
 /* hero */
-.hero{padding:56px 0 40px;position:relative}
-.hero .top{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:26px}
-.hero h1{font-size:clamp(76px,15.6vw,236px)}
-.hero h1 .l2{display:block;padding-left:12vw}
-.hero .row{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;margin-top:40px;align-items:end}
-.hero p.big{font-size:clamp(20px,2vw,25px);line-height:1.4;max-width:540px}
-.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.hero .stack{position:relative;height:520px}
-.hero .stack figure{position:absolute;width:52%;aspect-ratio:4/5;border-radius:10px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.25);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
-.hero .stack figure img{width:100%;height:100%;object-fit:cover}
-.hero .stack figure figcaption{position:absolute;left:10px;bottom:10px;background:rgba(246,242,234,.9);padding:6px 10px;border-radius:999px}
-.hero .stack .a{left:0;top:40px;transform:rotate(-6deg)}.hero .stack .b{left:26%;top:0;z-index:2;transform:rotate(2deg)}.hero .stack .c{right:0;top:70px;transform:rotate(7deg)}
-.hero .stack:hover .a{transform:rotate(-10deg) translateX(-20px)}.hero .stack:hover .c{transform:rotate(11deg) translateX(20px)}
-.sticker{position:absolute;right:4%;top:-30px;z-index:5;width:150px;height:150px;border-radius:50%;background:var(--ac);color:#fff;display:grid;place-items:center;text-align:center;font-family:'Syne';font-weight:800;text-transform:uppercase;font-size:22px;line-height:.95;transform:rotate(-12deg);animation:spin 18s linear infinite}
-@keyframes spin{to{transform:rotate(348deg)}}
-@media(max-width:820px){.hero .row{grid-template-columns:1fr}.hero .stack{height:380px}.sticker{width:110px;height:110px;font-size:16px;top:-10px}.hero h1 .l2{padding-left:0}}
+.hero{padding:32px 0 42px;position:relative}
+.hero .top{display:flex;justify-content:space-between;gap:10px 20px;flex-wrap:wrap;margin-bottom:18px}
+.hero h1{font-size:clamp(50px,10.2vw,148px)}
+.hero h1 .l2{display:block;padding-left:4vw}
+.hero .row{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;margin-top:24px;align-items:center}
+.hero p.big{font-size:clamp(18px,1.75vw,22px);line-height:1.42;max-width:560px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.hero .hero-meta{margin-top:14px;color:var(--mut)}
+.hero .hero-meta s{text-decoration:line-through;text-decoration-thickness:1.5px;opacity:.7}
+.hero-muse{position:relative}
+.hero-stage{position:relative;background:var(--ink);color:var(--cream);border-radius:18px;padding:22px 24px 20px;overflow:hidden;box-shadow:0 30px 60px rgba(18,20,20,.22)}
+.hero-stage::before{content:'';position:absolute;right:-60px;top:-60px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(232,119,46,.36),rgba(232,119,46,0) 70%);pointer-events:none}
+.hero-stage-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;position:relative;z-index:2;color:rgba(246,242,234,.75)}
+.hero-stage-top b{color:var(--gold);font-weight:700}
+.hero-stage-body{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:end;margin-top:12px;position:relative;z-index:2}
+.hero-stage-copy h2{font-size:clamp(38px,4vw,58px);line-height:.88}
+.hero-stage-copy h2 em{color:var(--gold)}
+.hero-stage-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px;padding-top:14px;border-top:1px solid rgba(246,242,234,.16)}
+.hero-stage-stats div b{display:block;font-family:'Archivo',sans-serif;font-stretch:62%;font-weight:900;font-size:36px;line-height:.88;color:var(--gold)}
+.hero-stage-stats div span{display:block;margin-top:4px;font-size:11px;color:rgba(246,242,234,.75)}
+.hero-jolly-wrap{position:relative;display:flex;align-items:flex-end;justify-content:center}
+.hero-jolly{width:clamp(146px,15.5vw,200px);height:auto;filter:drop-shadow(0 22px 28px rgba(0,0,0,.55));animation:bob 5s ease-in-out infinite}
+.hero-disc{margin-top:10px;font-size:11px;letter-spacing:.08em;color:var(--mut);line-height:1.45}
+@media(max-width:940px){.hero .row{grid-template-columns:1fr;gap:24px}.hero h1 .l2{padding-left:0}}
+@media(max-width:560px){.hero{padding:20px 0 32px}.hero .top{margin-bottom:14px;gap:6px 14px;font-size:11px}.hero h1{font-size:clamp(42px,11.6vw,58px)}.hero .row{margin-top:18px;gap:20px}.hero p.big{font-size:17px}.hero .cta{margin-top:18px;gap:10px}.hero .cta .btn{padding:14px 20px;font-size:15px}.hero-stage{padding:18px 16px 16px}.hero-stage-body{grid-template-columns:1fr auto;gap:12px;align-items:center}.hero-stage-copy h2{font-size:34px}.hero-stage-stats{margin-top:12px;padding-top:10px;gap:10px}.hero-stage-stats div b{font-size:30px}.hero-jolly{width:124px}}
 /* marquee */
 .mq{background:var(--ink);color:var(--cream);overflow:hidden;white-space:nowrap;padding:18px 0;border-block:1px solid #000}
 .mq div{display:inline-block;animation:mq 30s linear infinite;font-family:'Archivo';font-stretch:62%;font-weight:900;text-transform:uppercase;font-size:34px;letter-spacing:.01em}
@@ -62,13 +71,16 @@ section{padding:110px 0}
 .kk{display:flex;align-items:center;gap:14px;margin-bottom:20px}.kk::after{content:'';flex:1;height:1.5px;background:currentColor;opacity:.3}
 /* galeria */
 .gal{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
-.gal a{position:relative;border-radius:8px;overflow:hidden;aspect-ratio:4/5;background:#ddd}
-.gal a:nth-child(1),.gal a:nth-child(8){grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.gal .gal-item{position:relative;border-radius:8px;overflow:hidden;aspect-ratio:4/5;background:#ddd;border:0;padding:0;cursor:pointer;text-align:left;font:inherit;color:inherit;display:block;width:100%}
+.gal .gal-item:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+.gal .gal-item:nth-child(1),.gal .gal-item:nth-child(8){grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
 .gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
-.gal a:hover img{transform:scale(1.05)}
+.gal .gal-item:hover img{transform:scale(1.05)}
+.gal .gal-pill{position:absolute;right:10px;top:10px;background:rgba(18,20,20,.78);color:var(--cream);padding:5px 10px;border-radius:999px;font-size:10px;letter-spacing:.12em;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:background .2s}
+.gal .gal-item:hover .gal-pill{background:var(--ac);color:#fff}
 .gal .cap i{font-style:normal}
-.gal .cap{position:absolute;left:10px;bottom:10px;right:10px;display:flex;justify-content:space-between;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.6)}
-@media(max-width:820px){.gal{grid-template-columns:repeat(2,1fr)}.gal a:nth-child(1),.gal a:nth-child(8){grid-column:span 2;grid-row:auto;aspect-ratio:4/5}}
+.gal .cap{position:absolute;left:0;bottom:0;right:0;padding:24px 10px 10px;background:linear-gradient(to top,rgba(18,20,20,.72),rgba(18,20,20,0));display:flex;justify-content:space-between;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+@media(max-width:820px){.gal{grid-template-columns:repeat(2,1fr)}.gal .gal-item:nth-child(1),.gal .gal-item:nth-child(8){grid-column:span 2;grid-row:auto;aspect-ratio:4/5}}
 /* grátis */
 .free{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
 .book{position:relative;perspective:1600px}
@@ -145,6 +157,7 @@ section{padding:110px 0}
 .pc .tag{position:absolute;right:24px;top:24px;background:var(--gold);color:var(--ink);padding:7px 12px;border-radius:999px}
 .pc .btn{width:100%;justify-content:center}
 @media(max-width:820px){.price{grid-template-columns:1fr}}
+@media(max-width:560px){.pc{padding:28px 24px}.pc .tag{position:static;display:inline-block;margin-bottom:12px}}
 /* passos */
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .steps div{border-top:2px solid var(--ink);padding-top:18px}
@@ -165,9 +178,50 @@ details[open] summary::after{transform:rotate(45deg)}
 details p{margin-top:14px;max-width:780px;color:#3b3833}
 /* footer */
 footer{background:var(--ac);color:var(--ink);padding:80px 0 40px;overflow:hidden}
-footer .big{font-size:clamp(64px,13vw,200px)}
+footer .big{font-size:clamp(56px,12vw,190px)}
 footer .big em{color:var(--cream)}
-footer .row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:50px;border-top:1.5px solid rgba(18,20,20,.3);padding-top:22px}
+footer .foot-cta{display:flex;align-items:center;gap:14px 20px;flex-wrap:wrap;margin-top:32px}
+footer .foot-note{font-size:15px;max-width:460px;line-height:1.45}
+footer .row{display:flex;justify-content:space-between;gap:14px 20px;flex-wrap:wrap;margin-top:46px;border-top:1.5px solid rgba(18,20,20,.3);padding-top:22px}
+footer .row a:hover{text-decoration:underline;text-underline-offset:4px}
+/* modal prompt + lead */
+[hidden]{display:none!important}
+dialog.lp-modal{margin:auto;padding:0;border:0;border-radius:18px;width:min(94vw,860px);max-height:92dvh;background:var(--cream);color:var(--ink);box-shadow:0 36px 90px rgba(0,0,0,.5);overflow:auto}
+dialog.lp-modal:modal{overscroll-behavior:contain}
+dialog.lp-modal::backdrop{background:rgba(18,20,20,.76);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);overflow:hidden;overscroll-behavior:contain}
+.lp-modal-in{display:grid;grid-template-columns:.88fr 1.12fr;min-height:460px;position:relative}
+.lp-close{position:absolute;right:14px;top:14px;z-index:5;width:42px;height:42px;border-radius:999px;border:1.5px solid var(--line);background:rgba(246,242,234,.94);color:var(--ink);font-size:24px;line-height:1;cursor:pointer;display:grid;place-items:center;transition:background .2s,transform .2s}
+.lp-close:hover{background:var(--ink);color:var(--cream);transform:scale(1.04)}
+.lp-close:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.lp-media{background:#121414;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.lp-media img{width:100%;height:100%;object-fit:cover;display:block}
+.lp-media.is-pdf{padding:24px;background:#181919}
+.lp-media.is-pdf img{width:auto;max-height:420px;height:auto;border-radius:8px;box-shadow:0 20px 44px rgba(0,0,0,.45)}
+.lp-body{padding:28px 30px 26px;display:flex;flex-direction:column;gap:14px}
+.lp-kicker{color:var(--ac);padding-right:44px}
+.lp-title{font-size:clamp(34px,4vw,52px);line-height:.92;padding-right:36px}
+.lp-sub{font-size:15px;color:#3b3833;line-height:1.48}
+.lp-prompt-wrap{position:relative;background:#121414;color:var(--cream);border-radius:12px;padding:16px 18px;font-family:'JetBrains Mono',monospace;font-size:13px;line-height:1.62;text-transform:none;letter-spacing:0;max-height:220px;overflow-y:auto}
+.lp-prompt-wrap.is-locked{overflow:hidden;max-height:178px}
+.lp-prompt-wrap .lp-blur{filter:blur(5.5px);-webkit-filter:blur(5.5px);user-select:none;-webkit-user-select:none;pointer-events:none;opacity:.7}
+.lp-lock-fade{position:absolute;left:0;right:0;bottom:0;padding:28px 16px 12px;background:linear-gradient(to top,#121414 48%,rgba(18,20,20,0));font-family:'Familjen Grotesk',system-ui,sans-serif;font-size:13px;font-weight:700;color:var(--gold);display:flex;align-items:center;gap:8px}
+.lp-form{display:flex;flex-direction:column;gap:10px;margin-top:2px}
+.lp-form label{color:var(--ink)}
+.lp-field-row{display:flex;gap:10px;flex-wrap:wrap}
+.lp-field-row input[type="email"]{flex:1 1 200px;min-width:0;padding:14px 16px;border-radius:999px;border:1.5px solid rgba(18,20,20,.28);background:#fff;color:var(--ink);font:inherit;font-size:16px;transition:border-color .2s,box-shadow .2s}
+.lp-field-row input[type="email"]:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px rgba(217,84,43,.22)}
+.lp-field-row input[type="email"]:is(:user-invalid,.is-err){border-color:#B42318;background:#FFF5F4}
+.lp-field-row .btn{padding:14px 22px;font-size:15px;border:0;cursor:pointer;font-family:inherit;white-space:nowrap}
+.lp-field-row .btn:disabled{opacity:.65;cursor:wait;transform:none}
+.lp-err{display:none;color:#B42318;font-size:14px;font-weight:700;line-height:1.35}
+.lp-err.show{display:block}
+.lp-legal{font-size:13px;color:var(--mut);line-height:1.45}
+.lp-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:4px}
+.lp-actions .btn{border:0;cursor:pointer;font-family:inherit;padding:14px 22px;font-size:15px}
+.lp-actions .btn.ln{border:1.5px solid var(--ink);background:transparent;color:var(--ink)}
+.lp-status{font-size:14px;color:#205C3B;font-weight:700}
+.hp-field{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none}
+@media(max-width:740px){dialog.lp-modal{width:calc(100vw - 24px);max-height:90dvh;border-radius:16px}.lp-modal-in{grid-template-columns:1fr;min-height:0}.lp-media{max-height:220px}.lp-media img{object-position:center 14%}.lp-media.is-pdf{max-height:190px;padding:14px}.lp-media.is-pdf img{max-height:162px}.lp-body{padding:18px 18px 20px;gap:11px}.lp-field-row{flex-direction:column}.lp-field-row input[type="email"]{flex:0 0 auto;width:100%}.lp-field-row .btn,.lp-actions .btn{width:100%;justify-content:center}}
 .save s{text-decoration:line-through;text-decoration-thickness:2px;opacity:.6}
 .rv{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
@@ -177,22 +231,24 @@ footer .row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;m
 <a class="btn ink" href="#preco">Quero o Ouro →</a></div></nav>
 
 <header class="hero"><div class="wrap">
-<div class="top mono"><span>@lensesprompts · por Bruno Lenses</span><span>Imagem · UX · Sites · Cor</span></div>
-<h1 class="cond">Prompts que<span class="l2"><em>viram</em> foto de capa.</span></h1>
-<div class="row"><div><p class="big">Copie, cole, anexe 2 fotos suas e pronto: retrato de estúdio, editorial em Paris, capa de revista. Do mesmo jeito, sites e componentes que não parecem feitos por IA.</p>
-<div class="cta"><a class="btn ac" href="#gratis">Baixar 30 prompts grátis ↓</a><a class="btn ln" href="#ouro">Conhecer O Ouro</a></div></div>
-<div class="stack"><div class="sticker">30<br>grátis</div>
-<figure class="a"><img src="img/parispaper.jpg" alt="Homem lendo jornal encostado num SUV preto em Paris, gerado com prompt de IA"><figcaption class="mono">Nº 10</figcaption></figure>
-<figure class="b"><img src="img/green2.jpg" alt="Retrato de estúdio tom sobre tom em verde, gerado com prompt de IA"><figcaption class="mono">Nº 01</figcaption></figure>
-<figure class="c"><img src="img/red.jpg" alt="Headshot profissional com fundo vinho, gerado com prompt de IA"><figcaption class="mono">Nº 02</figcaption></figure></div></div>
+<div class="top mono"><span>@lensesprompts · por Bruno Lenses</span><span>Novo: Caderno Muse · 26 págs · 64 comandos</span></div>
+<h1 class="cond">Caderno Muse<span class="l2"><em>&amp; prompts</em> de capa.</span></h1>
+<div class="row"><div><p class="big">O agente de IA da Meta chegou ao Brasil em 3 de dezembro de 2026. Juntei <strong>26 páginas e 64 comandos prontos</strong> no Caderno Muse — dentro d’O Ouro, junto com 41 prompts de imagem, 10 componentes de vidro, 5 sites completos e 6 templates PSD.</p>
+<div class="cta"><a class="btn ac" href="#preco">Quero O Ouro · R$ 47 →</a><a class="btn ln" href="#gratis">30 prompts grátis ↓</a></div>
+<p class="mono hero-meta">De <s>R$ 89</s> por R$ 47 · pagamento único · garantia de 7 dias</p></div>
+<div class="hero-muse"><div class="hero-stage"><div class="hero-stage-top mono"><span>Novo · Edição 02</span><b>Dentro d’O Ouro</b></div>
+<div class="hero-stage-body"><div class="hero-stage-copy"><h2 class="cond">Caderno<br><em>Muse.</em></h2>
+<div class="hero-stage-stats"><div><b>26</b><span class="mono">páginas</span></div><div><b>64</b><span class="mono">comandos prontos</span></div></div></div>
+<div class="hero-jolly-wrap"><img class="hero-jolly" src="img/jolly.webp" alt="Jolly, o mascote do Muse" width="404" height="620" fetchpriority="high"></div></div></div>
+<p class="mono hero-disc">Guia independente, sem ligação com a Meta. Muse e Jolly são marcas da Meta.</p></div></div>
 </div></header>
 
-<div class="mq"><div>Retrato de estúdio<span>✦</span>Editorial & viagem<span>✦</span>Grids & trípticos<span>✦</span>Pôster & capa<span>✦</span>UX de vidro<span>✦</span>Landing pages<span>✦</span>Guia de cor<span>✦</span>Templates PSD<span>✦</span>Retrato de estúdio<span>✦</span>Editorial & viagem<span>✦</span>Grids & trípticos<span>✦</span>Pôster & capa<span>✦</span>UX de vidro<span>✦</span>Landing pages<span>✦</span>Guia de cor<span>✦</span>Templates PSD<span>✦</span></div></div>
+<div class="mq"><div>Caderno Muse<span>✦</span>64 comandos<span>✦</span>Retrato de estúdio<span>✦</span>Editorial &amp; viagem<span>✦</span>Grids &amp; trípticos<span>✦</span>Pôster &amp; capa<span>✦</span>UX de vidro<span>✦</span>Landing pages<span>✦</span>Guia de cor<span>✦</span>Templates PSD<span>✦</span>Caderno Muse<span>✦</span>64 comandos<span>✦</span>Retrato de estúdio<span>✦</span>Editorial &amp; viagem<span>✦</span>Grids &amp; trípticos<span>✦</span>Pôster &amp; capa<span>✦</span>UX de vidro<span>✦</span>Landing pages<span>✦</span>Guia de cor<span>✦</span>Templates PSD<span>✦</span></div></div>
 
 <section><div class="wrap">
 <div class="kk mono">(01) — Resultados</div>
-<div class="sh rv"><h2 class="cond">Feito com <em>1 prompt</em></h2><p>Todas essas fotos foram geradas com os prompts dos e-books, usando só o meu rosto como referência. O número é o prompt.</p></div>
-<div class="gal"><a href="#gratis" class="rv"><img loading="lazy" src="img/green2.jpg" alt="Verde poder — prompt de IA com o rosto do Bruno Lenses"><span class="cap mono"><i>Verde poder</i><i>Nº 01</i></span></a><a href="#gratis" class="rv"><img loading="lazy" src="img/parispaper.jpg" alt="Inverno em Paris — prompt de IA com o rosto do Bruno Lenses"><span class="cap mono"><i>Inverno em Paris</i><i>Nº 10</i></span></a><a href="#gratis" class="rv"><img loading="lazy" src="img/red.jpg" alt="Headshot vinho — prompt de IA com o rosto do Bruno Lenses"><span class="cap mono"><i>Headshot vinho</i><i>Nº 02</i></span></a><a href="#gratis" class="rv"><img loading="lazy" src="img/skate.jpg" alt="Longboard — prompt de IA com o rosto do Bruno Lenses"><span class="cap mono"><i>Longboard</i><i>Nº 16</i></span></a><a href="#gratis" class="rv"><img loading="lazy" src="img/glitch.jpg" alt="Pôster glitch — prompt de IA com o rosto do Bruno Lenses"><span class="cap mono"><i>Pôster glitch</i><i>Nº 26</i></span></a><a href="#gratis" class="rv"><img loading="lazy" src="img/hk.jpg" alt="Parado na multidão — prompt de IA com o rosto do Bruno Lenses"><span class="cap mono"><i>Parado na multidão</i><i>Nº 18</i></span></a><a href="#gratis" class="rv"><img loading="lazy" src="img/essence.jpg" alt="Capa de revista — prompt de IA com o rosto do Bruno Lenses"><span class="cap mono"><i>Capa de revista</i><i>Nº 27</i></span></a><a href="#gratis" class="rv"><img loading="lazy" src="img/toyota.jpg" alt="Linho branco — prompt de IA com o rosto do Bruno Lenses"><span class="cap mono"><i>Linho branco</i><i>Nº 15</i></span></a><a href="#gratis" class="rv"><img loading="lazy" src="img/fisheye.jpg" alt="Fisheye Gen Z — prompt de IA com o rosto do Bruno Lenses"><span class="cap mono"><i>Fisheye Gen Z</i><i>Nº 28</i></span></a><a href="#gratis" class="rv"><img loading="lazy" src="img/greenchin.jpg" alt="Pose do pensador — prompt de IA com o rosto do Bruno Lenses"><span class="cap mono"><i>Pose do pensador</i><i>Nº 09</i></span></a><a href="#gratis" class="rv"><img loading="lazy" src="img/bluetrip.jpg" alt="Tríptico azul — prompt de IA com o rosto do Bruno Lenses"><span class="cap mono"><i>Tríptico azul</i><i>Nº 23</i></span></a><a href="#gratis" class="rv"><img loading="lazy" src="img/londontee.jpg" alt="Estampa — prompt de IA com o rosto do Bruno Lenses"><span class="cap mono"><i>Estampa</i><i>Nº 30</i></span></a></div>
+<div class="sh rv"><h2 class="cond">Feito com <em>1 prompt</em></h2><p>Todas essas fotos foram geradas com os prompts dos e-books, usando só o meu rosto como referência. Clique em qualquer foto pra ver e copiar o prompt.</p></div>
+<div class="gal"><button type="button" class="gal-item rv" data-prompt="01"><img loading="lazy" src="img/green2.jpg" alt="Verde poder — prompt de IA com o rosto do Bruno Lenses"><span class="gal-pill mono">Ver prompt</span><span class="cap mono"><i>Verde poder</i><i>Nº 01</i></span></button><button type="button" class="gal-item rv" data-prompt="10"><img loading="lazy" src="img/parispaper.jpg" alt="Inverno em Paris — prompt de IA com o rosto do Bruno Lenses"><span class="gal-pill mono">Ver prompt</span><span class="cap mono"><i>Inverno em Paris</i><i>Nº 10</i></span></button><button type="button" class="gal-item rv" data-prompt="02"><img loading="lazy" src="img/red.jpg" alt="Headshot vinho — prompt de IA com o rosto do Bruno Lenses"><span class="gal-pill mono">Ver prompt</span><span class="cap mono"><i>Headshot vinho</i><i>Nº 02</i></span></button><button type="button" class="gal-item rv" data-prompt="16"><img loading="lazy" src="img/skate.jpg" alt="Longboard — prompt de IA com o rosto do Bruno Lenses"><span class="gal-pill mono">Ver prompt</span><span class="cap mono"><i>Longboard</i><i>Nº 16</i></span></button><button type="button" class="gal-item rv" data-prompt="26"><img loading="lazy" src="img/glitch.jpg" alt="Pôster glitch — prompt de IA com o rosto do Bruno Lenses"><span class="gal-pill mono">Ver prompt</span><span class="cap mono"><i>Pôster glitch</i><i>Nº 26</i></span></button><button type="button" class="gal-item rv" data-prompt="18"><img loading="lazy" src="img/hk.jpg" alt="Parado na multidão — prompt de IA com o rosto do Bruno Lenses"><span class="gal-pill mono">Ver prompt</span><span class="cap mono"><i>Parado na multidão</i><i>Nº 18</i></span></button><button type="button" class="gal-item rv" data-prompt="27"><img loading="lazy" src="img/essence.jpg" alt="Capa de revista — prompt de IA com o rosto do Bruno Lenses"><span class="gal-pill mono">Ver prompt</span><span class="cap mono"><i>Capa de revista</i><i>Nº 27</i></span></button><button type="button" class="gal-item rv" data-prompt="15"><img loading="lazy" src="img/toyota.jpg" alt="Linho branco — prompt de IA com o rosto do Bruno Lenses"><span class="gal-pill mono">Ver prompt</span><span class="cap mono"><i>Linho branco</i><i>Nº 15</i></span></button><button type="button" class="gal-item rv" data-prompt="28"><img loading="lazy" src="img/fisheye.jpg" alt="Fisheye Gen Z — prompt de IA com o rosto do Bruno Lenses"><span class="gal-pill mono">Ver prompt</span><span class="cap mono"><i>Fisheye Gen Z</i><i>Nº 28</i></span></button><button type="button" class="gal-item rv" data-prompt="09"><img loading="lazy" src="img/greenchin.jpg" alt="Pose do pensador — prompt de IA com o rosto do Bruno Lenses"><span class="gal-pill mono">Ver prompt</span><span class="cap mono"><i>Pose do pensador</i><i>Nº 09</i></span></button><button type="button" class="gal-item rv" data-prompt="23"><img loading="lazy" src="img/bluetrip.jpg" alt="Tríptico azul — prompt de IA com o rosto do Bruno Lenses"><span class="gal-pill mono">Ver prompt</span><span class="cap mono"><i>Tríptico azul</i><i>Nº 23</i></span></button><button type="button" class="gal-item rv" data-prompt="30"><img loading="lazy" src="img/londontee.jpg" alt="Estampa — prompt de IA com o rosto do Bruno Lenses"><span class="gal-pill mono">Ver prompt</span><span class="cap mono"><i>Estampa</i><i>Nº 30</i></span></button></div>
 </div></section>
 
 <section id="gratis" style="background:var(--cream)"><div class="wrap free">
@@ -204,13 +260,13 @@ footer .row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;m
 <li><b>03</b><div><h4>Componentes de vidro</h4><p>Card, menu e pastas em vidro líquido pra colar no Lovable ou no v0.</p></div></li>
 <li><b>02</b><div><h4>Landing pages</h4><p>Site de fotógrafo e página de mentoria, com cor e fonte definidas.</p></div></li>
 <li><b>01</b><div><h4>Guia de coloração</h4><p>60-30-10, paleta da sua foto, contraste e pares de fontes.</p></div></li></ul>
-<div class="cta" style="margin-top:28px;display:flex;gap:12px;flex-wrap:wrap"><a class="btn ac" href="lenses-prompts-30-prompts-gratis.pdf" download>Baixar o PDF grátis ↓</a><span class="mono save" style="align-self:center">salva pra usar <s>depois</s> <b>agora</b></span></div>
+<div class="cta" style="margin-top:28px;display:flex;gap:12px;flex-wrap:wrap"><a class="btn ac" href="lenses-prompts-30-prompts-gratis.pdf" download data-pdf-trigger>Baixar o PDF grátis ↓</a><span class="mono save" style="align-self:center">salva pra usar <s>depois</s> <b>agora</b></span></div>
 </div></div></section>
 
 <section id="muse" class="muse-s"><div class="wrap">
 <div class="kk mono">(Novo) — O Ouro · Edição 02</div>
 <div class="muse-g"><div class="rv"><h2 class="cond">Caderno<br><em>Muse.</em></h2>
-<p class="lead">O agente de IA da Meta chegou ao Brasil em 3 de dezembro e a internet encheu de dica solta. Juntei o que está espalhado em mais de 40 fontes (o anúncio oficial, a imprensa, testes reais e vídeos de criadores) num caderno de 26 páginas dentro do Ouro.</p>
+<p class="lead">O agente de IA da Meta chegou ao Brasil em 3 de dezembro de 2026 e a internet encheu de dica solta. Juntei o que está espalhado em mais de 40 fontes (o anúncio oficial, a imprensa, testes reais e vídeos de criadores) num caderno de 26 páginas dentro do Ouro.</p>
 <ul><li><b>64 comandos prontos</b> pra copiar: Espaços, imagens, rotinas de criador e de marca e pedidos que economizam dinheiro</li><li><b>6 ajustes de segurança</b> antes do primeiro pedido</li><li><b>Promessa x realidade:</b> o que os vídeos dizem e o que existe de verdade no Brasil</li><li><b>Instagram:</b> o que não automatizar pra não travar a sua conta</li></ul>
 <a class="btn ink" href="#preco" style="margin-top:30px">Quero O Ouro com o Caderno Muse · R$ 47 →</a>
 <p class="mono disc">Guia independente, sem ligação com a Meta. Muse e Jolly são marcas da Meta.</p></div>
@@ -227,7 +283,7 @@ footer .row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;m
 <div class="nums rv"><div><b>64</b><span class="mono">comandos pro Muse</span></div><div><b>41</b><span class="mono">prompts de imagem</span></div><div><b>15</b><span class="mono">sites e componentes</span></div><div><b>06</b><span class="mono">templates PSD</span></div></div>
 <div class="pages"><figure><img src="img/pg-muse.jpg" alt="Página do e-book O Ouro: abertura do Caderno Muse"><figcaption class="mono">Novo · Caderno Muse</figcaption></figure><figure><img src="img/pg-promessa.jpg" alt="Página do e-book O Ouro: o que os vídeos prometem x o que existe"><figcaption class="mono">Promessa x realidade</figcaption></figure><figure><img src="img/pg-instagram.jpg" alt="Página do e-book O Ouro: o que não automatizar no Instagram"><figcaption class="mono">Instagram: não automatize</figcaption></figure><figure><img src="img/pg-formula.jpg" alt="Página do e-book O Ouro: A anatomia do prompt"><figcaption class="mono">A anatomia do prompt</figcaption></figure><figure><img src="img/pg-dois.jpg" alt="Página do e-book O Ouro: 6 séries inéditas"><figcaption class="mono">6 séries inéditas</figcaption></figure><figure><img src="img/pg-ux.jpg" alt="Página do e-book O Ouro: 10 componentes de vidro"><figcaption class="mono">10 componentes de vidro</figcaption></figure><figure><img src="img/pg-site.jpg" alt="Página do e-book O Ouro: 5 sites completos"><figcaption class="mono">5 sites completos</figcaption></figure><figure><img src="img/pg-paletas.jpg" alt="Página do e-book O Ouro: 20 paletas pinceladas"><figcaption class="mono">20 paletas pinceladas</figcaption></figure><figure><img src="img/pg-psd.jpg" alt="Página do e-book O Ouro: Templates PSD"><figcaption class="mono">Templates PSD</figcaption></figure></div>
 <div class="ouro-grid"><div class="rv"><h3 class="cond" style="font-size:clamp(48px,6vw,86px)">Tudo que vem <em>dentro</em></h3>
-<ul style="margin-top:26px"><li><b style="color:var(--gold)">Novo:</b> Caderno Muse, com 64 comandos e o guia de segurança do agente da Meta</li><li>39 prompts inéditos em 6 séries: luxo, viagem, estúdio de cor, P&B autoral, negócios e arte</li><li>A fórmula do prompt, os 6 erros que deixam a foto com cara de IA e as 3 mensagens que seguram o seu rosto igual em todas as fotos</li><li>10 componentes de vidro líquido, 2 deles exclusivos</li><li>5 sites completos: portfólio, link na bio, mentoria, loja e evento</li><li>Sistema de cor: modo escuro, gradiente, emoção, 20 paletas e 8 pares de fontes</li><li>6 templates PSD em camadas, com textos editáveis</li></ul>
+<ul style="margin-top:26px"><li><b style="color:var(--gold)">Novo:</b> Caderno Muse, com 26 páginas, 64 comandos e o guia de segurança do agente da Meta</li><li>41 prompts de imagem (39 inéditos) em 6 séries: luxo, viagem, estúdio de cor, P&amp;B autoral, negócios e arte</li><li>A fórmula do prompt, os 6 erros que deixam a foto com cara de IA e as 3 mensagens que seguram o seu rosto igual em todas as fotos</li><li>10 componentes de vidro, 7 que não estão no grátis</li><li>5 sites completos: portfólio, página de links, mentoria, loja e evento</li><li>Sistema de cor: modo escuro, gradiente, emoção, 20 paletas e 8 pares de fontes</li><li>6 templates PSD em camadas, com textos editáveis</li></ul>
 <a class="btn gold" href="#preco" style="margin-top:30px">Quero O Ouro · de <s style="opacity:.6;margin:0 4px">R$ 89</s> por R$ 47 →</a></div>
 <div class="book rv"><img src="img/ouro-capa.jpg" alt="Capa do e-book O Ouro do Lenses Prompts"></div></div>
 </div></section>
@@ -292,8 +348,8 @@ footer .row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;m
 <section id="preco"><div class="wrap">
 <div class="kk mono">(06) — Escolha</div>
 <div class="sh rv"><h2 class="cond">Comece <em>grátis.</em></h2><p>O grátis é pra você testar. O Ouro é pra quem quer fazer disso o próprio conteúdo, site e marca.</p></div>
-<div class="price"><div class="pc f rv"><h3>E-book grátis</h3><div class="v"><small>R$</small>0</div><ul><li>30 prompts de imagem</li><li>3 componentes de vidro</li><li>2 landing pages</li><li>Guia de coloração</li></ul><a class="btn ln" href="lenses-prompts-30-prompts-gratis.pdf" download>Baixar agora ↓</a></div>
-<div class="pc o rv"><span class="tag mono">Completo</span><h3>O Ouro</h3><div class="was mono">de <s>R$ 89</s> por</div><div class="v" style="margin-top:6px"><small>R$</small>47</div><ul><li>Tudo do grátis</li><li>Novo: Caderno Muse com 64 comandos</li><li>41 prompts de imagem (39 inéditos)</li><li>10 componentes de vidro + 5 sites completos</li><li>Sistema de cor com 20 paletas e 8 pares de fontes</li><li>6 templates PSD editáveis</li><li>Pagamento único. PDF + PSDs pra sempre.</li></ul><a class="btn gold" href="https://buy.stripe.com/fZuaEYeyy2e04aXfNf5Vu00" target="_blank" rel="noopener">Comprar O Ouro →</a><p class="mono" style="margin-top:14px;text-align:center;opacity:.7">Pix ou cartão · pagamento seguro Stripe</p></div></div>
+<div class="price"><div class="pc f rv"><h3>E-book grátis</h3><div class="v"><small>R$</small>0</div><ul><li>30 prompts de imagem</li><li>3 componentes de vidro</li><li>2 landing pages</li><li>Guia de coloração</li></ul><a class="btn ln" href="lenses-prompts-30-prompts-gratis.pdf" download data-pdf-trigger>Baixar agora ↓</a></div>
+<div class="pc o rv"><span class="tag mono">Completo</span><h3>O Ouro</h3><div class="was mono">de <s>R$ 89</s> por</div><div class="v" style="margin-top:6px"><small>R$</small>47</div><ul><li>Novo: Caderno Muse (26 páginas e 64 comandos)</li><li>41 prompts de imagem (39 inéditos)</li><li>10 componentes de vidro + 5 sites completos</li><li>Sistema de cor com 20 paletas e 8 pares de fontes</li><li>6 templates PSD editáveis</li><li>Pagamento único. PDF + PSDs pra sempre.</li><li>Garantia de 7 dias: não curtiu, devolvo 100%.</li></ul><a class="btn gold" href="https://buy.stripe.com/fZuaEYeyy2e04aXfNf5Vu00" target="_blank" rel="noopener">Comprar O Ouro →</a><p class="mono" style="margin-top:14px;text-align:center;opacity:.78">Pix ou cartão · pagamento seguro Stripe · garantia de 7 dias</p></div></div>
 </div></section>
 
 <section id="mais" class="gold-s"><div class="wrap">
@@ -320,12 +376,309 @@ footer .row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;m
 <details><summary>Os prompts de site funcionam onde?</summary><p>No Lovable, no v0 e no Bolt. Você cola o prompt e a IA monta a página. Depois é só trocar textos e fotos.</p></details>
 <details><summary>O Caderno Muse é oficial da Meta?</summary><p>Não. É um guia independente que junta, em português, o que a Meta anunciou, o que a imprensa testou e o que criadores contaram. Cada página tem a data da conferência, porque o Muse muda toda semana.</p></details>
 <details><summary>Como recebo O Ouro?</summary><p>Na hora. Assim que o pagamento é aprovado (Pix ou cartão), você cai na página de download do PDF e dos templates PSD e recebe o recibo por e-mail. Pagamento único, sem mensalidade.</p></details>
+<details><summary>Tem garantia se eu não gostar?</summary><p>Sim, garantia de 7 dias. Se você abrir O Ouro e achar que não faz sentido pra você, é só mandar uma mensagem no Direct do <a href="https://ig.me/m/lensesprompts" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">@lensesprompts</a> dentro de 7 dias que eu devolvo 100% do valor, sem pergunta e sem burocracia.</p></details>
 </div></section>
 
 <footer><div class="wrap"><div class="big cond">Salva pra usar<br><s style="opacity:.45">depois</s> <em>agora.</em></div>
-<div class="row mono"><a href="https://instagram.com/lensesprompts" target="_blank" rel="noopener">Instagram @lensesprompts ↗</a><a href="https://brunolenses.com">brunolenses.com</a><span>© Bruno Lenses</span></div></div></footer>
+<div class="foot-cta"><a class="btn ink" href="#preco">Quero O Ouro · R$ 47 →</a><p class="foot-note">Garantia de 7 dias com reembolso total. Alguma dúvida antes de comprar? Chama no <a href="https://ig.me/m/lensesprompts" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">Direct do @lensesprompts ↗</a></p></div>
+<div class="row mono"><a href="https://ig.me/m/lensesprompts" target="_blank" rel="noopener">Direct @lensesprompts ↗</a><a href="https://instagram.com/lensesprompts" target="_blank" rel="noopener">Instagram @lensesprompts ↗</a><a href="https://brunolenses.com">brunolenses.com</a><span>Garantia de 7 dias · © Bruno Lenses</span></div></div></footer>
+
+<dialog id="lp-modal" class="lp-modal" closedby="any" aria-labelledby="lp-modal-title">
+<div class="lp-modal-in">
+<button type="button" class="lp-close" id="lp-close" aria-label="Fechar janela">×</button>
+<div class="lp-media" id="lp-media"><img id="lp-img" src="img/green2.jpg" alt=""></div>
+<div class="lp-body">
+<div class="mono lp-kicker" id="lp-kicker">Prompt Nº 01</div>
+<h1 class="cond lp-title" id="lp-modal-title">Verde poder</h1>
+<p class="lp-sub" id="lp-sub"></p>
+<div class="lp-prompt-wrap" id="lp-prompt-wrap">
+<div id="lp-prompt-text"></div>
+<div class="lp-lock-fade" id="lp-lock-fade"><span>✦ Coloque seu e-mail abaixo pra liberar o prompt inteiro</span></div>
+</div>
+<form class="lp-form" id="lp-lead-form" novalidate>
+<label class="mono" for="lp-email" id="lp-email-label">Seu e-mail pra liberar</label>
+<input type="text" name="site" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="lp-field-row">
+<input type="email" id="lp-email" name="email" inputmode="email" autocomplete="email" required placeholder="voce@exemplo.com" aria-invalid="false">
+<button type="submit" class="btn ac" id="lp-submit">Liberar prompt →</button>
+</div>
+<p class="lp-err" id="lp-email-err" role="alert" aria-live="polite"></p>
+<p class="lp-legal">Você recebe prompts e novidades do Lenses Prompts por e-mail. Dá pra sair quando quiser.</p>
+</form>
+<div class="lp-actions" id="lp-actions" hidden>
+<button type="button" class="btn ac" id="lp-copy">Copiar prompt</button>
+<a class="btn ln" id="lp-pdf-link" href="lenses-prompts-30-prompts-gratis.pdf" download>Baixar os 30 prompts (PDF) ↓</a>
+</div>
+<p class="lp-status" id="lp-status" aria-live="polite" hidden></p>
+</div></div></dialog>
+
 <script>
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+(()=>{
+const ENDPOINT='https://efozkhsulhjzpzujpygu.supabase.co/functions/v1/lead-prompts';
+const PDF_URL='lenses-prompts-30-prompts-gratis.pdf';
+const PROMPTS={
+'01':{title:'Verde poder',img:'img/green2.jpg',alt:'Verde poder — retrato de estúdio tom sobre tom em verde',text:'A photorealistic, highly detailed studio portrait of the person in the uploaded photos (keep the face identical). He sits confidently with hands clasped on his lap in a dark green velvet tufted wingback armchair. Tailored emerald green suit over a plain white crew-neck t-shirt, crisp white leather sneakers with green accents, thin gold chain, silver chronograph watch. Background: solid muted green seamless paper. Cinematic softbox lighting, sharp focus, luxury aesthetic. Shot on a medium format camera, 85mm lens, f/1.8. Vertical 4:5.'},
+'02':{title:'Headshot vinho',img:'img/red.jpg',alt:'Headshot vinho — retrato profissional com fundo vinho',text:'Tight studio headshot of the person in the uploaded photos (keep the face identical). Head and shoulders, facing the camera, calm serious expression, chin slightly down. Charcoal ribbed crew-neck sweater. Solid deep burgundy-red seamless background. One large softbox at 45° camera left, subtle fill, soft falloff, gentle rim light on the shoulders. 85mm, f/2.8, eye level, razor-sharp eyes, natural skin texture with visible pores, no plastic retouching. Rich reds, warm skin, deep blacks. Vertical 4:5.'},
+'09':{title:'Pose do pensador',img:'img/greenchin.jpg',alt:'Pose do pensador — retrato de estúdio verde com mão no queixo',text:'Studio portrait of the person in the uploaded photos (keep the face identical) seated in a dark green velvet wingback armchair, leaning back slightly, one hand at the chin in a thinking pose, legs crossed. Emerald green suit, white t-shirt, white sneakers, silver watch. Muted green seamless backdrop, soft cinematic key light from the left, gentle vignette. 85mm, full body, luxury editorial mood. Vertical 4:5.'},
+'10':{title:'Inverno em Paris',img:'img/parispaper.jpg',alt:'Inverno em Paris — editorial de rua em Paris',text:'A vertical, high-contrast editorial street fashion photograph of the person in the uploaded photos (keep the face identical). He leans on the back of a polished black luxury SUV on a wet cobblestone street, reading an open newspaper with black leather gloves, a paper coffee cup resting on the car. Tailored black wool coat, thin gold chain. Behind him: white Parisian stone buildings covered in dark olive-green ivy and a pale yellow awning. High-angle view. Diffused overcast winter daylight, moody, refined luxury atmosphere. Monochrome palette with green and pale yellow accents, no grain.'},
+'15':{title:'Linho branco',img:'img/toyota.jpg',alt:'Linho branco — editorial de verão com camisa de linho e carro clássico',text:'Summer lifestyle portrait of the person in the uploaded photos (keep the face identical) leaning on the front of a vintage grey Toyota Land Cruiser parked on a sunny residential street, talking on the phone, sunglasses on. Crisp white linen shirt with sleeves rolled up, beige linen trousers, brown leather loafers, silver watch. Behind him a lush wall of green vines with small red flowers. Bright natural midday light, soft shadows, warm and fresh colors. 50mm, eye level, full body, vertical 4:5.'},
+'16':{title:'Longboard',img:'img/skate.jpg',alt:'Longboard — foto de ação descendo estrada de montanha no pôr do sol',text:'Cinematic action shot of the person in the uploaded photos (keep the face identical) riding a longboard downhill on a winding mountain road, crouched low with one hand near the board, burgundy knit sweater, beige trousers, white sneakers, small canvas backpack. Lush green valley and rocky peaks, low golden-hour sun flaring from behind the mountains. Strong motion blur on the asphalt and road lines, subject sharp. Low camera angle close to the ground, 24mm, dynamic composition, warm film color grade. Vertical 4:5.'},
+'18':{title:'Parado na multidão',img:'img/hk.jpg',alt:'Parado na multidão — retrato de rua com longa exposição em Hong Kong',text:'Street portrait of the person in the uploaded photos (keep the face identical) standing perfectly still in the middle of a crowded Hong Kong street, looking at the camera, navy t-shirt and thin gold chain. Pedestrians rushing past on both sides rendered with long-exposure motion blur, double-decker trams and red taxis in the background, tall old buildings with signs, warm hazy sunset light at the end of the street. He is the only sharp element. 35mm, eye level, cinematic color grade. Vertical 4:5.'},
+'23':{title:'Tríptico azul',img:'img/bluetrip.jpg',alt:'Tríptico azul — três retratos empilhados no mesmo fundo azul cobalto',text:'Create a vertical triptych (3 stacked frames) of studio portraits of the person in the uploaded photos (keep the face identical in all three). Background: deep cobalt-blue painted wall with a soft diagonal beam of window light. Wardrobe: fitted beige knit t-shirt, beige trousers, thin gold chain. Frame 1: close-up smiling, head and shoulders. Frame 2: medium shot crouching, hand on chin. Frame 3: full body standing, hands in pockets. Same light and color in all three, 85mm look, soft contrast, natural skin. Thin gaps between frames. Vertical 9:16.'},
+'26':{title:'Pôster glitch',img:'img/glitch.jpg',alt:'Pôster glitch — pôster gráfico de moda com efeito glitch sobre vermelho',text:'Graphic fashion poster of the person in the uploaded photos (keep the face identical), full body, standing, three-quarter view, in a black leather jacket, patterned cargo pants and chunky boots, gold chain. Photo treated in high-contrast black and white with halftone grain. Solid bright red background (#E53225). Horizontal glitch streaks and pixel-sort smears trailing to the left of his body in black and red. Tiny technical typography in the corners (vertical text, catalog numbers, a small barcode at the bottom right). Swiss-style minimal layout. Vertical 4:5.'},
+'27':{title:'Capa de revista',img:'img/essence.jpg',alt:'Capa de revista — capa editorial masculina com o rosto de referência',text:"Fictional menswear magazine cover featuring the person in the uploaded photos (keep the face identical), full body, standing confidently in a minimalist concrete and warm-wood interior. Slim navy two-piece suit, white shirt with open collar, brown leather shoes, silver watch. Large serif masthead 'ESSENCE MEN' at the top (the masthead partially behind his head), cover lines on the left 'The New Business of Style' and on the bottom right 'Premium Menswear'. Soft diffused daylight, neutral palette with navy as the main color. High-end editorial magazine cover, vertical 4:5."},
+'28':{title:'Fisheye Gen Z',img:'img/fisheye.jpg',alt:'Fisheye Gen Z — retrato editorial com lente olho-de-peixe em fundo laranja',text:'High-fashion editorial image of the person in the uploaded photos (keep the face identical). Exaggerated fisheye lens close-up shot from above: he crouches toward the lens, one hand lowering oversized black sunglasses with light-green tinted lenses, face large and rounded by the distortion. Pastel green knitted short-sleeve shirt with visible texture, pastel green trousers, gold watch and bracelet. Background: clean solid bright orange with soft, even studio light and gentle shadows. Playful, surreal Gen Z editorial cover vibe. Ultra-clean details, slight grain, bold composition.'},
+'30':{title:'Estampa',img:'img/londontee.jpg',alt:'Estampa — mockup de camiseta streetwear com estampa personalizada',text:"Streetwear t-shirt graphic print mockup featuring the person in the uploaded photos (keep the face identical): a front-facing photo of him smiling, where a horizontal strip across his eyes is replaced by a London skyline (Big Ben, the Eye, Tower Bridge) with pixel-glitch edges. Big bold 'LON' and 'DON' on either side of his face in black condensed letters. Small streetwear details: 'Stitching dreams into reality', 'Since 1983 co.', a thin line-art heartbeat at the bottom. Printed on a cream heavyweight tee, flat lay, vertical 4:5."}
+};
+
+const modal=document.getElementById('lp-modal');
+const closeBtn=document.getElementById('lp-close');
+const mediaEl=document.getElementById('lp-media');
+const imgEl=document.getElementById('lp-img');
+const kickerEl=document.getElementById('lp-kicker');
+const titleEl=document.getElementById('lp-modal-title');
+const subEl=document.getElementById('lp-sub');
+const promptWrap=document.getElementById('lp-prompt-wrap');
+const promptText=document.getElementById('lp-prompt-text');
+const lockFade=document.getElementById('lp-lock-fade');
+const form=document.getElementById('lp-lead-form');
+const emailInput=document.getElementById('lp-email');
+const emailLabel=document.getElementById('lp-email-label');
+const submitBtn=document.getElementById('lp-submit');
+const errEl=document.getElementById('lp-email-err');
+const actionsEl=document.getElementById('lp-actions');
+const copyBtn=document.getElementById('lp-copy');
+const pdfLink=document.getElementById('lp-pdf-link');
+const statusEl=document.getElementById('lp-status');
+
+let currentMode='prompt';
+let currentNum='01';
+let currentOrigin='prompt-01';
+let sessionUnlocked=false;
+let copyTimer;
+
+function isLeadSaved(){
+  if(sessionUnlocked)return true;
+  try{return localStorage.getItem('lp_lead')==='1';}catch(e){return false;}
+}
+function saveLead(){
+  sessionUnlocked=true;
+  try{localStorage.setItem('lp_lead','1');}catch(e){}
+}
+function clearError(){
+  errEl.textContent='';
+  errEl.classList.remove('show');
+  emailInput.classList.remove('is-err');
+  emailInput.setAttribute('aria-invalid','false');
+  emailInput.removeAttribute('aria-describedby');
+}
+function showError(msg){
+  errEl.textContent=msg;
+  errEl.classList.add('show');
+  emailInput.classList.add('is-err');
+  emailInput.setAttribute('aria-invalid','true');
+  emailInput.setAttribute('aria-describedby','lp-email-err');
+}
+function triggerPdfDownload(){
+  const a=document.createElement('a');
+  a.href=PDF_URL;
+  a.setAttribute('download','lenses-prompts-30-prompts-gratis.pdf');
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+}
+function renderPromptContent(text,unlocked){
+  promptText.textContent='';
+  if(unlocked){
+    promptWrap.classList.remove('is-locked');
+    lockFade.hidden=true;
+    promptText.textContent=text;
+    return;
+  }
+  promptWrap.classList.add('is-locked');
+  lockFade.hidden=false;
+  const cut=text.indexOf(' ',92);
+  const splitAt=cut>60&&cut<125?cut:96;
+  const visiblePart=document.createTextNode(text.slice(0,splitAt)+' ');
+  const blurredPart=document.createElement('span');
+  blurredPart.className='lp-blur';
+  blurredPart.setAttribute('aria-hidden','true');
+  blurredPart.textContent=text.slice(splitAt+1);
+  promptText.append(visiblePart,blurredPart);
+}
+function renderModalState(unlocked){
+  clearError();
+  statusEl.hidden=true;
+  statusEl.textContent='';
+  if(currentMode==='pdf'){
+    mediaEl.classList.add('is-pdf');
+    imgEl.src='img/gratis-capa.jpg';
+    imgEl.alt='Capa do e-book grátis 30 prompts que viram foto de capa';
+    kickerEl.textContent='E-book grátis · PDF';
+    titleEl.textContent='30 prompts grátis';
+    subEl.textContent='30 prompts de imagem com resultado, 3 componentes de vidro, 2 landing pages e guia de coloração.';
+    subEl.hidden=false;
+    promptWrap.hidden=true;
+    emailLabel.textContent='Seu e-mail pra liberar o PDF';
+    submitBtn.textContent='Baixar PDF grátis ↓';
+    if(unlocked){
+      form.hidden=true;
+      actionsEl.hidden=false;
+      copyBtn.hidden=true;
+      pdfLink.textContent='Baixar o PDF novamente ↓';
+      pdfLink.className='btn ac';
+      statusEl.textContent='Download liberado. Se não começou sozinho, clique no botão acima.';
+      statusEl.hidden=false;
+    }else{
+      form.hidden=false;
+      actionsEl.hidden=true;
+    }
+    return;
+  }
+  const item=PROMPTS[currentNum];
+  if(!item)return;
+  mediaEl.classList.remove('is-pdf');
+  imgEl.src=item.img;
+  imgEl.alt=item.alt;
+  kickerEl.textContent='Prompt Nº '+currentNum;
+  titleEl.textContent=item.title;
+  subEl.textContent='Anexe 2 ou 3 fotos nítidas do seu rosto no ChatGPT ou no Gemini e cole o prompt abaixo.';
+  subEl.hidden=false;
+  promptWrap.hidden=false;
+  renderPromptContent(item.text,unlocked);
+  emailLabel.textContent='Seu e-mail pra ver o prompt completo';
+  submitBtn.textContent='Liberar prompt →';
+  if(unlocked){
+    form.hidden=true;
+    actionsEl.hidden=false;
+    copyBtn.hidden=false;
+    copyBtn.textContent='Copiar prompt';
+    pdfLink.textContent='Baixar os 30 prompts (PDF) ↓';
+    pdfLink.className='btn ln';
+  }else{
+    form.hidden=false;
+    actionsEl.hidden=true;
+  }
+}
+function openPromptModal(num){
+  currentMode='prompt';
+  currentNum=num;
+  currentOrigin='prompt-'+num;
+  renderModalState(isLeadSaved());
+  if(!modal.open)modal.showModal();
+  modal.scrollTop=0;
+  if(!isLeadSaved()&&window.innerWidth>740){try{emailInput.focus({preventScroll:true});}catch(_){}}
+}
+function openPdfModal(){
+  currentMode='pdf';
+  currentOrigin='pdf-gratis';
+  renderModalState(isLeadSaved());
+  if(!modal.open)modal.showModal();
+  modal.scrollTop=0;
+  if(!isLeadSaved()&&window.innerWidth>740){try{emailInput.focus({preventScroll:true});}catch(_){}}
+}
+
+document.querySelectorAll('.gal-item[data-prompt]').forEach(btn=>{
+  btn.addEventListener('click',()=>openPromptModal(btn.dataset.prompt));
+});
+document.querySelectorAll('[data-pdf-trigger]').forEach(link=>{
+  link.addEventListener('click',e=>{
+    if(isLeadSaved())return;
+    e.preventDefault();
+    openPdfModal();
+  });
+});
+
+closeBtn.addEventListener('click',()=>modal.close());
+if(!('closedBy' in HTMLDialogElement.prototype)){
+  let downOut=false;
+  const isOut=e=>{
+    const r=modal.getBoundingClientRect();
+    return e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom;
+  };
+  modal.addEventListener('pointerdown',e=>{downOut=isOut(e);});
+  modal.addEventListener('pointerup',e=>{if(downOut&&isOut(e))modal.close();});
+}
+
+emailInput.addEventListener('input',()=>{
+  if(errEl.classList.contains('show'))clearError();
+});
+
+form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  clearError();
+  const email=emailInput.value.trim();
+  const hp=form.elements.site?form.elements.site.value:'';
+  if(!email||!emailInput.checkValidity()||!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){
+    showError('Confere o seu e-mail');
+    emailInput.focus();
+    return;
+  }
+  const prevText=submitBtn.textContent;
+  submitBtn.disabled=true;
+  submitBtn.textContent='Liberando...';
+  try{
+    const res=await fetch(ENDPOINT,{
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({email,origem:currentOrigin,site:hp})
+    });
+    if(res.status===400){
+      showError('Confere o seu e-mail');
+      emailInput.focus();
+      return;
+    }
+    let data=null;
+    try{data=await res.json();}catch(_){}
+    if(res.ok&&data&&data.ok){
+      saveLead();
+    }else{
+      sessionUnlocked=true;
+    }
+    renderModalState(true);
+    if(currentMode==='pdf'){
+      triggerPdfDownload();
+    }
+  }catch(_){
+    sessionUnlocked=true;
+    renderModalState(true);
+    if(currentMode==='pdf'){
+      triggerPdfDownload();
+    }
+  }finally{
+    submitBtn.disabled=false;
+    submitBtn.textContent=prevText;
+  }
+});
+
+copyBtn.addEventListener('click',async()=>{
+  const item=PROMPTS[currentNum];
+  if(!item)return;
+  let copied=false;
+  try{
+    await navigator.clipboard.writeText(item.text);
+    copied=true;
+  }catch(_){
+    try{
+      const ta=document.createElement('textarea');
+      ta.value=item.text;
+      ta.style.position='fixed';
+      ta.style.opacity='0';
+      document.body.appendChild(ta);
+      ta.select();
+      copied=document.execCommand('copy');
+      ta.remove();
+    }catch(__){}
+  }
+  if(copied){
+    clearTimeout(copyTimer);
+    copyBtn.textContent='Prompt copiado ✓';
+    copyTimer=setTimeout(()=>{copyBtn.textContent='Copiar prompt';},2500);
+  }
+});
+})();
 </script>
 </body></html>
