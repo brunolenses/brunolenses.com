@@ -233,7 +233,7 @@ footer .disc{font-size:14px;color:var(--mut);margin-top:18px;max-width:760px}
 <div class="fix"><a class="btn red comprar" href="#comprar">Quero por R$ 9,90 →</a></div>
 
 <script>
-const LINK = ''; // link de pagamento: só depois da aprovação do Bruno
+const LINK = 'https://buy.stripe.com/aFa4gAeyycSE9vhasV5Vu02';
 if (LINK) document.querySelectorAll('.comprar').forEach(a => { a.href = LINK; a.rel = 'noopener'; });
 const F = [['Vicente Corte','O Diretor','#E63B2E','Odeia o óbvio e corta tudo que não tem conflito.'],['Otto Vance','O Inventor','#2448FF','Pensa em protótipo, não em plano.'],['Holmes','O Detetive','#111','Dados primeiro. Opinião depois.'],['Kika Brand','A Estrategista','#FF4FA3','Transforma qualquer detalhe em vitrine.'],['Rex','O Anti-herói','#7A2BD9','Debocha de tudo, mas está do seu lado.'],['Dona Cida','A Avó Conselheira','#1F8A4C','Quem tem pressa come cru.']];
 document.getElementById('fichas').innerHTML = F.map(([n,p,c,t]) => `<div class="ficha" style="--c:${c}"><div class="t"><div class="mono">${p}</div><div class="cond">${n}</div></div><p>${t}</p></div>`).join('');
