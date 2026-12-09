@@ -50,6 +50,31 @@ Um site bonito que não vende é um site errado. Responda estas perguntas. Se fa
 - **Tipografia com personalidade.** Referências que o Bruno gosta: @osheacreations e @design.deb.
 - Se o Bruno pedir algo que fere o objetivo, mostre o custo em uma frase e proponha a alternativa.
 
+### O olhar do Bruno: como ele avalia um site
+O Bruno rola o site como um cliente exigente e julga três coisas. Construa pensando nelas desde o começo.
+
+1. **Suavidade: nada entra seco.**
+   - Toda foto entra com transição: dissolve, se revela por máscara, sobe ou faz um zoom leve.
+   - Toda passagem de seção tem continuidade: arco que sobe, cortina, cor que inunda ou a foto que cresce até a tela cheia. Nada de uma seção simplesmente acabar e a próxima começar.
+   - Carrossel troca de imagem com cruzamento (crossfade rápido), nunca com corte seco.
+   - Duração de 0,6 a 1,2 s, com curva suave (ease-out). Com "reduzir movimento", tudo vira um fade simples.
+2. **Respiro: o texto nunca briga com nada.**
+   - Texto sobre foto só numa área calma da imagem, ou com um véu ou degradê por baixo. Se a foto e a letra brigam, troque o recorte da foto ou o lugar do texto.
+   - Enfeites (flores, folhas, recortes) nunca cobrem texto.
+   - Em celular, o menu fixo nunca fica por cima de título ou de foto: reserve a área dele.
+   - Letras nunca se tocam:
+     - títulos grandes condensados com entrelinha de pelo menos 0,95;
+     - títulos-frase com entrelinha de pelo menos 1,1;
+     - nada de espaçamento negativo que faça as letras encostarem.
+   - Se faltar a fonte ideal, improvisar é bem-vindo (ex.: comprimir uma serifa pra parecer condensada). Mas confira a leitura em tamanho real antes de entregar.
+3. **Delicadeza no acabamento: o detalhe é o que vende pra empresa.**
+   - Forma geométrica é exata. Círculo é círculo: um quadrado com `border-radius: 50%` ou um `clip-path: circle()`, nunca uma oval esticada pela largura da tela. Um texto que acompanha a curva usa o mesmo raio da forma.
+   - Imagens que se juntam não deixam linha na emenda: sobreponha 1 px ou troque, no fim, pela imagem inteira.
+   - Recortes (nuvens, flores) com borda limpa e cor coerente com a cena. Nuvem de dia é branca e leve, não um céu fechado.
+   - Antes de entregar, olhe cada print com zoom procurando linha, borda, sobreposição e letra cortada.
+
+**Como ele julga:** só conta o que estava no pedido. O que vai além e reforça a experiência (como um botão de dia e noite que troca a foto) é bônus. Por isso, ao escrever um pedido pra outra IA, coloque estes três pontos com todas as letras.
+
 ### Quando o Bruno manda um vídeo de referência ("quero o site assim")
 O vídeo mostra o jeito que ele quer. Não chute pelo começo e pelo fim: veja quadro a quadro.
 
@@ -60,7 +85,7 @@ O vídeo mostra o jeito que ele quer. Não chute pelo começo e pelo fim: veja q
 2. **Monte folhas de contato** (vários quadros numa imagem só) e olhe todas antes de concluir.
 3. **Escreva a ficha do site** num arquivo `FICHA.md`. Cada seção, de cima pra baixo, leva:
    - o print do momento-chave;
-   - o que aparece;
+   - o que aparece e **como cada foto e cada texto entram** (a suavidade);
    - o efeito com nome e tradução (ex.: "mask reveal, o texto sobe de trás de uma máscara");
    - a duração em segundos e o atraso entre os elementos;
    - as cores em HEX e as fontes (ou as mais parecidas que são livres);
