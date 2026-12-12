@@ -7,20 +7,25 @@
 
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // Catálogo completo do Lightbox (8 fotos Ronco do Bugio + 4 fotos Espaço Tranquilum)
+  // Catálogo completo do Lightbox (fotos da Ronco do Bugio + 5 vídeos @lensescreator intercalados + 4 fotos Espaço Tranquilum)
   const LIGHTBOX_ITEMS = [
-    { src: './assets/img/ronco-cafe-cama.webp', legenda: '01 · Manhãs assim · Ronco do Bugio', alt: 'Café da manhã servido na cama, com bandeja de vime, bule branco, frutas e pães' },
-    { src: './assets/img/ronco-prato.webp', legenda: '02 · Detalhes que contam a história · Ronco do Bugio', alt: 'Prato servido com capricho em mesa posta, com taça ao lado' },
-    { src: './assets/img/ronco-cafe-jardim.webp', legenda: '03 · Café no jardim · Ronco do Bugio', alt: 'Mesa de café da manhã no jardim, com pães, frutas, suco e flores' },
-    { src: './assets/img/ronco-picole-mata.webp', legenda: '04 · Leveza · Ronco do Bugio', alt: 'Mão segurando um picolé diante de uma pedra e da mata, com um fio de água caindo' },
-    { src: './assets/img/ronco-bar-drink.webp', legenda: '05 · O ofício por trás do drink · Ronco do Bugio', alt: 'Bartender preparando um drink sob a luz da janela, com taças penduradas acima' },
-    { src: './assets/img/ronco-picole-close.webp', legenda: '06 · Doce · Ronco do Bugio', alt: 'Picolé escuro segurado na mão, em close, com a água desfocada ao fundo' },
-    { src: './assets/img/ronco-piscina.webp', legenda: '07 · Sol, piscina e calma · Ronco do Bugio', alt: 'Hóspede descansando à beira da piscina, com três bebidas sobre folha tropical' },
-    { src: './assets/img/ronco-bar-casa.webp', legenda: '08 · O bar da casa · Ronco do Bugio', alt: 'Bartender agitando a coqueteleira no bar da pousada, com prateleiras de garrafas ao fundo' },
-    { src: './assets/img/tranquilum-externa.webp', legenda: '09 · Área externa e fogueira · Espaço Tranquilum', alt: 'Área externa do Espaço Tranquilum com fogueira de pedra, varanda de madeira e balanço' },
-    { src: './assets/img/tranquilum-01.webp', legenda: '10 · Chegada na suíte · Espaço Tranquilum', alt: 'Hóspede de vestido verde segurando a mão do acompanhante ao chegar na suíte do Espaço Tranquilum' },
-    { src: './assets/img/tranquilum-03.webp', legenda: '11 · Balanço na varanda · Espaço Tranquilum', alt: 'Hóspede sentada no balanço do Espaço Tranquilum com um drink na mão' },
-    { src: './assets/img/tranquilum-02.webp', legenda: '12 · Luz quente na banheira · Espaço Tranquilum', alt: 'Hóspede de robe preto e renda em pé na banheira da suíte do Espaço Tranquilum entre paredes de troncos de madeira' },
+    { type: 'image', src: './assets/img/ronco-cafe-cama.webp', legenda: '01 · Manhãs assim · Ronco do Bugio', alt: 'Café da manhã servido na cama, com bandeja de vime, bule branco, frutas e pães' },
+    { type: 'video', src: './assets/video/jardim-do-palacio.mp4', poster: './assets/video/jardim-do-palacio.webp', legenda: '02 · Jardim do palácio · Vídeo @lensescreator', alt: 'Vídeo: Jardim do palácio' },
+    { type: 'image', src: './assets/img/ronco-prato.webp', legenda: '03 · Detalhes que contam a história · Ronco do Bugio', alt: 'Prato servido com capricho em mesa posta, com taça ao lado' },
+    { type: 'video', src: './assets/video/deck-com-vista.mp4', poster: './assets/video/deck-com-vista.webp', legenda: '04 · Deck com vista pro mar · Vídeo @lensescreator', alt: 'Vídeo: Deck com vista pro mar' },
+    { type: 'image', src: './assets/img/ronco-cafe-jardim.webp', legenda: '05 · Café no jardim · Ronco do Bugio', alt: 'Mesa de café da manhã no jardim, com pães, frutas, suco e flores' },
+    { type: 'image', src: './assets/img/ronco-picole-mata.webp', legenda: '06 · Leveza · Ronco do Bugio', alt: 'Mão segurando um picolé diante de uma pedra e da mata, com um fio de água caindo' },
+    { type: 'video', src: './assets/video/vista-ilhabela.mp4', poster: './assets/video/vista-ilhabela.webp', legenda: '07 · Vista de Ilhabela · Vídeo @lensescreator', alt: 'Vídeo: Vista de Ilhabela' },
+    { type: 'image', src: './assets/img/ronco-bar-drink.webp', legenda: '08 · O ofício por trás do drink · Ronco do Bugio', alt: 'Bartender preparando um drink sob a luz da janela, com taças penduradas acima' },
+    { type: 'image', src: './assets/img/ronco-picole-close.webp', legenda: '09 · Doce · Ronco do Bugio', alt: 'Picolé escuro segurado na mão, em close, com a água desfocada ao fundo' },
+    { type: 'video', src: './assets/video/sente-a-brisa.mp4', poster: './assets/video/sente-a-brisa.webp', legenda: '10 · Sente a brisa · Vídeo @lensescreator', alt: 'Vídeo: Sente a brisa' },
+    { type: 'image', src: './assets/img/ronco-piscina.webp', legenda: '11 · Sol, piscina e calma · Ronco do Bugio', alt: 'Hóspede descansando à beira da piscina, com três bebidas sobre folha tropical' },
+    { type: 'video', src: './assets/video/fim-de-tarde.mp4', poster: './assets/video/fim-de-tarde.webp', legenda: '12 · Fim de tarde · Vídeo @lensescreator', alt: 'Vídeo: Fim de tarde' },
+    { type: 'image', src: './assets/img/ronco-bar-casa.webp', legenda: '13 · O bar da casa · Ronco do Bugio', alt: 'Bartender agitando a coqueteleira no bar da pousada, com prateleiras de garrafas ao fundo' },
+    { type: 'image', src: './assets/img/tranquilum-externa.webp', legenda: '14 · Área externa e fogueira · Espaço Tranquilum', alt: 'Área externa do Espaço Tranquilum com fogueira de pedra, varanda de madeira e balanço' },
+    { type: 'image', src: './assets/img/tranquilum-01.webp', legenda: '15 · Chegada na suíte · Espaço Tranquilum', alt: 'Hóspede de vestido verde segurando a mão do acompanhante ao chegar na suíte do Espaço Tranquilum' },
+    { type: 'image', src: './assets/img/tranquilum-03.webp', legenda: '16 · Balanço na varanda · Espaço Tranquilum', alt: 'Hóspede sentada no balanço do Espaço Tranquilum com um drink na mão' },
+    { type: 'image', src: './assets/img/tranquilum-02.webp', legenda: '17 · Luz quente na banheira · Espaço Tranquilum', alt: 'Hóspede de robe preto e renda em pé na banheira da suíte do Espaço Tranquilum entre paredes de troncos de madeira' },
   ];
 
   const body = document.body;
@@ -199,46 +204,103 @@
   function setupDialogs() {
     const lbDialog = document.getElementById('lightbox-dialog');
     const lbImg = document.getElementById('lb-img');
+    const lbVideo = document.getElementById('lb-video');
     const lbCaption = document.getElementById('lb-caption');
     let lbIndex = 0;
 
-    function showLightboxPhoto(idx) {
+    function stopLightboxVideo() {
+      if (!lbVideo) return;
+      lbVideo.pause();
+      lbVideo.removeAttribute('src');
+      lbVideo.removeAttribute('poster');
+      lbVideo.load();
+      lbVideo.hidden = true;
+    }
+
+    function pauseAllCarouselVideos() {
+      document.querySelectorAll('[data-video-card] video').forEach((v) => {
+        v.pause();
+      });
+    }
+
+    function showLightboxItem(idx) {
       lbIndex = (idx + LIGHTBOX_ITEMS.length) % LIGHTBOX_ITEMS.length;
       const item = LIGHTBOX_ITEMS[lbIndex];
-      if (lbImg) {
-        lbImg.src = item.src;
-        lbImg.alt = item.alt;
+
+      if (item.type === 'video' && lbVideo) {
+        pauseAllCarouselVideos();
+        if (lbImg) lbImg.hidden = true;
+        lbVideo.hidden = false;
+        lbVideo.poster = item.poster || '';
+        lbVideo.src = item.src;
+        lbVideo.setAttribute('aria-label', item.alt || item.legenda);
+        lbVideo.muted = false;
+        lbVideo.playsInline = true;
+        lbVideo.load();
+        const playPromise = lbVideo.play();
+        if (playPromise && typeof playPromise.catch === 'function') {
+          playPromise.catch(() => {
+            lbVideo.muted = true;
+            lbVideo.play().catch(() => {});
+          });
+        }
+      } else {
+        stopLightboxVideo();
+        if (lbImg) {
+          lbImg.hidden = false;
+          lbImg.src = item.src;
+          lbImg.alt = item.alt;
+        }
       }
+
       if (lbCaption) lbCaption.textContent = item.legenda;
     }
 
+    function openLightboxAt(idx) {
+      if (lbDialog && !lbDialog.open) {
+        if (lenis) lenis.stop();
+        lbDialog.showModal();
+      }
+      showLightboxItem(idx);
+    }
+
     document.querySelectorAll('[data-lightbox-idx]').forEach((trigger) => {
-      trigger.addEventListener('click', () => {
+      trigger.addEventListener('click', (e) => {
+        if (e.target.closest('[data-video-sound]')) return;
         const idx = parseInt(trigger.dataset.lightboxIdx, 10) || 0;
-        showLightboxPhoto(idx);
-        if (lbDialog && !lbDialog.open) {
-          if (lenis) lenis.stop();
-          lbDialog.showModal();
-        }
+        openLightboxAt(idx);
       });
+      if (trigger.tagName !== 'BUTTON' && trigger.tagName !== 'A') {
+        trigger.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            const idx = parseInt(trigger.dataset.lightboxIdx, 10) || 0;
+            openLightboxAt(idx);
+          }
+        });
+      }
     });
 
-    document.getElementById('lb-prev')?.addEventListener('click', () => showLightboxPhoto(lbIndex - 1));
-    document.getElementById('lb-next')?.addEventListener('click', () => showLightboxPhoto(lbIndex + 1));
+    document.getElementById('lb-prev')?.addEventListener('click', () => showLightboxItem(lbIndex - 1));
+    document.getElementById('lb-next')?.addEventListener('click', () => showLightboxItem(lbIndex + 1));
 
     if (lbDialog) {
       lbDialog.addEventListener('keydown', (e) => {
-        if (e.key === 'ArrowLeft') showLightboxPhoto(lbIndex - 1);
-        if (e.key === 'ArrowRight') showLightboxPhoto(lbIndex + 1);
+        if (e.key === 'ArrowLeft') showLightboxItem(lbIndex - 1);
+        if (e.key === 'ArrowRight') showLightboxItem(lbIndex + 1);
       });
       let touchX = null;
       lbDialog.addEventListener('touchstart', (e) => { touchX = e.changedTouches[0].clientX; }, { passive: true });
       lbDialog.addEventListener('touchend', (e) => {
         if (touchX === null) return;
         const dx = e.changedTouches[0].clientX - touchX;
-        if (Math.abs(dx) > 48) showLightboxPhoto(lbIndex + (dx < 0 ? 1 : -1));
+        if (Math.abs(dx) > 48) showLightboxItem(lbIndex + (dx < 0 ? 1 : -1));
         touchX = null;
       }, { passive: true });
+      lbDialog.addEventListener('close', () => {
+        stopLightboxVideo();
+        if (typeof window.__syncCarouselVideos === 'function') window.__syncCarouselVideos();
+      });
     }
 
     // Gatilhos de modais gerais
@@ -394,6 +456,7 @@
     }
 
     updateChromeThemeFromViewport();
+    if (typeof window.__syncCarouselVideos === 'function') window.__syncCarouselVideos();
   }
 
   /* ========================================================================
@@ -505,9 +568,18 @@
             pin: true,
             scrub: 0.75,
             invalidateOnRefresh: true,
-            onEnter: () => setChromeTheme('dark'),
-            onEnterBack: () => setChromeTheme('dark'),
-            onUpdate: () => setChromeTheme('dark'),
+            onEnter: () => {
+              setChromeTheme('dark');
+              if (typeof window.__syncCarouselVideos === 'function') window.__syncCarouselVideos();
+            },
+            onEnterBack: () => {
+              setChromeTheme('dark');
+              if (typeof window.__syncCarouselVideos === 'function') window.__syncCarouselVideos();
+            },
+            onUpdate: () => {
+              setChromeTheme('dark');
+              if (typeof window.__syncCarouselVideos === 'function') window.__syncCarouselVideos();
+            },
           },
         });
       }
@@ -634,6 +706,7 @@
     window.addEventListener('resize', updateChromeThemeFromViewport, { passive: true });
     ScrollTrigger.refresh();
     updateChromeThemeFromViewport();
+    if (typeof window.__syncCarouselVideos === 'function') window.__syncCarouselVideos();
   }
 
   function init() {
@@ -661,59 +734,117 @@
   }
 })();
 
-/* Vídeos intercalados no carrossel do portfólio: tocam ao aparecer na tela, pausam ao sair; toque liga/desliga o som */
+/* Vídeos intercalados no carrossel do portfólio: autoplay confiável no Safari/Chrome e botão de som independente */
 (function () {
-  var cards = document.querySelectorAll('[data-video-card]');
+  var cards = Array.from(document.querySelectorAll('[data-video-card]'));
   if (!cards.length) return;
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var allVideos = [];
+  var items = [];
 
-  function syncCardState(card, v) {
+  function syncBadge(card, v) {
     var unmuted = !v.muted;
     card.classList.toggle('is-unmuted', unmuted);
-    card.setAttribute('aria-pressed', String(unmuted));
+    var btn = card.querySelector('[data-video-sound]');
+    if (btn) btn.setAttribute('aria-pressed', String(unmuted));
     var txt = card.querySelector('.gal-video-txt');
     if (txt) txt.textContent = unmuted ? 'SOM ATIVO' : 'VÍDEO · SOM';
   }
 
-  var observer = new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-      var card = entry.target;
-      var v = card.querySelector('video');
-      if (!v) return;
-      if (entry.isIntersecting) {
-        if (v.preload === 'none') v.preload = 'auto';
-        if (!reduced) v.play().catch(function () {});
-      } else {
-        v.pause();
+  function safeAutoplay(v) {
+    v.defaultMuted = true;
+    v.playsInline = true;
+    v.setAttribute('playsinline', '');
+    v.setAttribute('webkit-playsinline', '');
+    if (v.preload !== 'auto') {
+      v.preload = 'auto';
+      if (v.readyState === 0) v.load();
+    }
+    var p = v.play();
+    if (p && typeof p.catch === 'function') {
+      p.catch(function () {
+        v.muted = true;
+        v.play().catch(function () {});
+      });
+    }
+  }
+
+  function syncVisibleVideos() {
+    var lb = document.getElementById('lightbox-dialog');
+    var lbOpen = !!(lb && lb.open);
+    var vw = window.innerWidth;
+    var vh = window.innerHeight;
+
+    items.forEach(function (item) {
+      var v = item.v;
+      var card = item.card;
+      if (lbOpen) {
+        if (!v.paused) v.pause();
+        return;
+      }
+      var r = card.getBoundingClientRect();
+      var near = r.bottom > -240 && r.top < vh + 240 && r.right > -480 && r.left < vw + 480;
+      var visible = r.bottom > 20 && r.top < vh - 20 && r.right > 20 && r.left < vw - 20;
+
+      if (near && v.preload !== 'auto') {
+        v.preload = 'auto';
+        if (v.readyState === 0) v.load();
+      }
+
+      if (visible && !reduced) {
+        if (v.paused) safeAutoplay(v);
+      } else if (!visible) {
+        if (!v.paused) v.pause();
         if (!v.muted) {
           v.muted = true;
-          syncCardState(card, v);
+          syncBadge(card, v);
         }
       }
     });
-  }, { threshold: 0.25 });
+  }
+
+  window.__syncCarouselVideos = syncVisibleVideos;
 
   cards.forEach(function (card) {
     var v = card.querySelector('video');
     if (!v) return;
-    allVideos.push({ card: card, v: v });
-    observer.observe(card);
+    v.defaultMuted = true;
+    v.muted = true;
+    v.playsInline = true;
+    items.push({ card: card, v: v });
 
-    card.addEventListener('click', function () {
-      if (v.preload === 'none') v.preload = 'auto';
-      var willUnmute = v.muted;
-      allVideos.forEach(function (item) {
-        if (item.v !== v) {
-          item.v.muted = true;
-          syncCardState(item.card, item.v);
+    var soundBtn = card.querySelector('[data-video-sound]');
+    if (soundBtn) {
+      soundBtn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        var willUnmute = v.muted;
+        items.forEach(function (other) {
+          if (other.v !== v) {
+            other.v.muted = true;
+            syncBadge(other.card, other.v);
+          }
+        });
+        v.muted = !willUnmute;
+        if (v.preload !== 'auto') {
+          v.preload = 'auto';
+          if (v.readyState === 0) v.load();
         }
-      });
-      v.muted = !willUnmute;
-      if (willUnmute || v.paused) {
         v.play().catch(function () {});
-      }
-      syncCardState(card, v);
-    });
+        syncBadge(card, v);
+      });
+    }
   });
+
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function () {
+      syncVisibleVideos();
+    }, { threshold: [0, 0.25] });
+    cards.forEach(function (c) { io.observe(c); });
+  }
+
+  window.addEventListener('scroll', syncVisibleVideos, { passive: true });
+  window.addEventListener('resize', syncVisibleVideos, { passive: true });
+  document.addEventListener('visibilitychange', function () {
+    if (!document.hidden) syncVisibleVideos();
+  });
+  syncVisibleVideos();
 })();

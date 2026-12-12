@@ -1337,7 +1337,7 @@ body.intro-active .chrome-ui {
 .gal-tall  { width: clamp(260px, 24.5vw, 360px); height: 64vh; }
 .gal-mid   { width: clamp(245px, 22vw, 330px); height: 54vh; }
 .gal-wide  { width: clamp(400px, 42vw, 590px); height: 56vh; }
-.gal-video { width: clamp(260px, 36vh, 360px); height: 64vh; cursor: pointer; }
+.gal-video { width: clamp(260px, 36vh, 360px); height: 64vh; cursor: zoom-in; }
 
 .gal-card img,
 .gal-card video {
@@ -2232,12 +2232,18 @@ dialog::backdrop {
   gap: 14px;
 }
 
-.lb-figure img {
+.lb-figure img,
+.lb-figure video {
   max-height: 80vh;
   max-width: 100%;
   width: auto;
-  border-radius: 3px;
+  border-radius: 4px;
   box-shadow: 0 28px 64px rgba(0, 0, 0, 0.55);
+  background: #0d1611;
+}
+
+.lb-figure [hidden] {
+  display: none !important;
 }
 
 .lb-figure figcaption {
