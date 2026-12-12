@@ -660,3 +660,30 @@
     init();
   }
 })();
+
+/* Seção vídeos: toca quando aparece na tela, pausa quando sai; toque liga/desliga o som */
+(function () {
+  var videos = document.querySelectorAll('.video-card video');
+  if (!videos.length) return;
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      var v = entry.target;
+      if (entry.isIntersecting) {
+        if (v.preload === 'none') v.preload = 'auto';
+        v.play().catch(function () {});
+      } else {
+        v.pause();
+      }
+    });
+  }, { threshold: 0.35 });
+  videos.forEach(function (v) {
+    observer.observe(v);
+    v.addEventListener('click', function () {
+      v.muted = !v.muted;
+      if (!v.muted) {
+        videos.forEach(function (other) { if (other !== v) other.muted = true; });
+        v.play().catch(function () {});
+      }
+    });
+  });
+})();
