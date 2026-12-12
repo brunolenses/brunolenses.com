@@ -661,29 +661,59 @@
   }
 })();
 
-/* Seção vídeos: toca quando aparece na tela, pausa quando sai; toque liga/desliga o som */
+/* Vídeos intercalados no carrossel do portfólio: tocam ao aparecer na tela, pausam ao sair; toque liga/desliga o som */
 (function () {
-  var videos = document.querySelectorAll('.video-card video');
-  if (!videos.length) return;
+  var cards = document.querySelectorAll('[data-video-card]');
+  if (!cards.length) return;
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var allVideos = [];
+
+  function syncCardState(card, v) {
+    var unmuted = !v.muted;
+    card.classList.toggle('is-unmuted', unmuted);
+    card.setAttribute('aria-pressed', String(unmuted));
+    var txt = card.querySelector('.gal-video-txt');
+    if (txt) txt.textContent = unmuted ? 'SOM ATIVO' : 'VÍDEO · SOM';
+  }
+
   var observer = new IntersectionObserver(function (entries) {
     entries.forEach(function (entry) {
-      var v = entry.target;
+      var card = entry.target;
+      var v = card.querySelector('video');
+      if (!v) return;
       if (entry.isIntersecting) {
         if (v.preload === 'none') v.preload = 'auto';
-        v.play().catch(function () {});
+        if (!reduced) v.play().catch(function () {});
       } else {
         v.pause();
+        if (!v.muted) {
+          v.muted = true;
+          syncCardState(card, v);
+        }
       }
     });
-  }, { threshold: 0.35 });
-  videos.forEach(function (v) {
-    observer.observe(v);
-    v.addEventListener('click', function () {
-      v.muted = !v.muted;
-      if (!v.muted) {
-        videos.forEach(function (other) { if (other !== v) other.muted = true; });
+  }, { threshold: 0.25 });
+
+  cards.forEach(function (card) {
+    var v = card.querySelector('video');
+    if (!v) return;
+    allVideos.push({ card: card, v: v });
+    observer.observe(card);
+
+    card.addEventListener('click', function () {
+      if (v.preload === 'none') v.preload = 'auto';
+      var willUnmute = v.muted;
+      allVideos.forEach(function (item) {
+        if (item.v !== v) {
+          item.v.muted = true;
+          syncCardState(item.card, item.v);
+        }
+      });
+      v.muted = !willUnmute;
+      if (willUnmute || v.paused) {
         v.play().catch(function () {});
       }
+      syncCardState(card, v);
     });
   });
 })();
